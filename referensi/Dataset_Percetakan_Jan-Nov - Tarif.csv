@@ -1,0 +1,19 @@
+"Tarif dasar finishing (ESTIMASI - ubah sel biru, seluruh dataset ikut berubah)",,,,
+,,,,
+Jenis Finishing,Satuan Unit,Tarif Dasar (Rp / unit / pcs),Biaya Minimum (Rp / pekerjaan),Keterangan
+Lipat,lipatan,70,150.000,"Lipat mesin. Lipat 2 = 1 lipatan, Lipat 3 = 2 lipatan, Lipat 4 = 3 lipatan"
+Bending,garis creasing,50,100.000,Garis bending/creasing sebelum dilipat; untuk kertas tebal (art carton >= 210 gsm)
+Jahit Kawat,titik kawat,90,150.000,Jilid staples/saddle stitch. Umumnya 2 titik; 3-4 titik untuk ukuran besar/tebal
+Jahit Benang,katern,200,250.000,1 katern = 16 halaman. Tarif naik sesuai jumlah katern
+Lem,cm tebal punggung,1.200,250.000,Perfect binding/hot melt; tarif per cm tebal punggung
+Potong,potongan,40,75.000,Jasa potong (guillotine/trim). Unit = jumlah potongan; trim buku 3 sisi = 3 potongan
+Wrapping,pcs,250,100.000,Bungkus plastik (shrink/OPP) per eksemplar
+,,,,
+Faktor jumlah cetak (dikali tarif dasar),,,,
+Qty Min,Qty Maks,Faktor,,
+0,200,"1,50",,
+201,500,"1,25",,
+501,1000,"1,10",,
+1001,3500,"1,00",,
+3501,5000,"0,90",,
+5001,dst,"0,80",,

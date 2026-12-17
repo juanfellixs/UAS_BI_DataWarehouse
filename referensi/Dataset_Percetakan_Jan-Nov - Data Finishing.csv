@@ -1,0 +1,1348 @@
+Tanggal,No Transaksi,Pelanggan,Produk,Ukuran,Halaman,Jenis Finishing,Detail Finishing,Jumlah Unit Finishing,Satuan Unit,Banyaknya (pcs),Tarif per Unit (Rp/pcs),Harga Satuan (Rp/pcs),Biaya Minimum (Rp),Jumlah (Rp)
+01-01-2026,01937,Koperasi Persada Karya,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+01-01-2026,01936,Toko Unggul Merdeka,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,3.200,40,40,75.000,128.000
+01-01-2026,01938,UD Berlian Rejeki,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,250,50,150,75.000,75.000
+01-01-2026,01936,Toko Unggul Merdeka,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+01-01-2026,01938,UD Berlian Rejeki,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,250,1.500,1.050,250.000,262.500
+02-01-2026,01940,Toko Kencana Cendana,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+02-01-2026,01939,UD Cendana Teknik,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,4.000,45,45,100.000,180.000
+02-01-2026,01943,Yayasan Sukses Raya,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+02-01-2026,01939,UD Cendana Teknik,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+02-01-2026,01941,PT Surya Djaya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,5.000,65,130,150.000,650.000
+02-01-2026,01940,Toko Kencana Cendana,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,2.000,40,120,75.000,240.000
+02-01-2026,01942,Salon Idaman,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+02-01-2026,01943,Yayasan Sukses Raya,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,750,1.320,1.188,250.000,891.000
+02-01-2026,01941,PT Surya Djaya,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,5.000,45,90,100.000,450.000
+03-01-2026,01945,Sekolah Victoria,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,200,135,270,150.000,150.000
+03-01-2026,01944,UD Cendana Teknik,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+03-01-2026,01945,Sekolah Victoria,Brosur A3,29.7x42 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,3.400,50,150,100.000,510.000
+03-01-2026,01944,UD Cendana Teknik,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,4.000,35,70,75.000,280.000
+05-01-2026,01947,Percetakan Teknik Kencana,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,300,115,230,150.000,150.000
+05-01-2026,01948,Salon Cahaya Kartika,Katalog A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,500,1.500,1.050,250.000,525.000
+06-01-2026,01949,Apotek Mandala,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,300,1.500,1.650,250.000,495.000
+06-01-2026,01950,Apotek Teknik Fajar,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,4.000,45,90,100.000,360.000
+06-01-2026,01949,Apotek Mandala,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,300,115,230,150.000,150.000
+06-01-2026,01950,Apotek Teknik Fajar,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+06-01-2026,01951,Bimbel Zamrud Optima,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+07-01-2026,01957,Percetakan Teknik Kencana,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.500,50,50,100.000,100.000
+07-01-2026,01952,Klinik Idaman Nirwana,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,300,250,1.500,250.000,450.000
+07-01-2026,01953,Klinik Nusa Bintang,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,500,65,65,100.000,100.000
+07-01-2026,01955,CV Fajar Zamrud,Brosur A4,21x29.7 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,750,55,110,100.000,100.000
+07-01-2026,01954,Yayasan Cahaya Kartika,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+07-01-2026,01952,Klinik Idaman Nirwana,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,300,50,150,75.000,75.000
+07-01-2026,01956,Percetakan Agung,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.000,70,140,150.000,420.000
+07-01-2026,01955,CV Fajar Zamrud,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,750,75,150,150.000,150.000
+07-01-2026,01957,Percetakan Teknik Kencana,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,300,250,2.000,250.000,600.000
+08-01-2026,01958,Resto Pratama Anggun,Booklet A4 32 hal,21x29.7 cm,32,Potong,Trim 3 sisi (3 potongan),3,potongan,500,50,150,75.000,75.000
+08-01-2026,01958,Resto Pratama Anggun,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+10-01-2026,01961,CV Agung Tunas,Booklet A5 48 hal,14.8x21 cm,48,Wrapping,Bungkus plastik per eksemplar,1,pcs,150,375,375,100.000,100.000
+10-01-2026,01964,PT Kencana Bintang,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.200,70,140,150.000,168.000
+10-01-2026,01963,CV Agung Tunas,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+10-01-2026,01960,Percetakan Teknik Kencana,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,5.000,35,35,75.000,175.000
+10-01-2026,01959,Resto Sejahtera Harapan,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,500,315,315,100.000,157.500
+10-01-2026,01962,UD Abadi Bumi,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,1.500,1.200,840,250.000,1.260.000
+10-01-2026,01964,PT Kencana Bintang,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+10-01-2026,01959,Resto Sejahtera Harapan,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+10-01-2026,01963,CV Agung Tunas,Brosur A3,29.7x42 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.500,250,250,100.000,375.000
+10-01-2026,01960,Percetakan Teknik Kencana,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+10-01-2026,01962,UD Abadi Bumi,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+10-01-2026,01961,CV Agung Tunas,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+13-01-2026,01965,Koperasi Mandala Sentosa,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+13-01-2026,01965,Koperasi Mandala Sentosa,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,500,65,130,100.000,100.000
+14-01-2026,01966,Bengkel Zamrud Pratama,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,300,65,130,100.000,100.000
+14-01-2026,01968,Percetakan Santoso Samudra,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+14-01-2026,01966,Bengkel Zamrud Pratama,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,300,90,180,150.000,150.000
+14-01-2026,01967,Resto Pratama Anggun,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+14-01-2026,01968,Percetakan Santoso Samudra,Katalog A5 80 hal,14.8x21 cm,80,Lem,"Perfect binding, punggung 0.5 cm","0,5",cm tebal punggung,2.000,1.200,600,250.000,1.200.000
+14-01-2026,01967,Resto Pratama Anggun,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.400,50,50,100.000,170.000
+15-01-2026,01969,Klinik Zamrud Lestari,Katalog A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,750,1.320,792,250.000,594.000
+15-01-2026,01970,UD Cipta Tirta,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.000,75,75,150.000,150.000
+15-01-2026,01969,Klinik Zamrud Lestari,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,750,45,135,75.000,101.250
+15-01-2026,01970,UD Cipta Tirta,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,150,1.800,1.980,250.000,297.000
+16-01-2026,01975,Sekolah Sejahtera Persada,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,200,1.800,1.980,250.000,396.000
+16-01-2026,01972,PT Surya Djaya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,7.500,55,165,150.000,1.237.500
+16-01-2026,01971,Resto Kreasi Mitra,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,2.000,200,1.200,250.000,2.400.000
+16-01-2026,01975,Sekolah Sejahtera Persada,Buku A5 192 hal,14.8x21 cm,192,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+16-01-2026,01973,Percetakan Karya,Buku A5 192 hal,14.8x21 cm,192,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.000,250,250,100.000,500.000
+16-01-2026,01976,Katering Dharma Nirwana,Katalog A5 80 hal,14.8x21 cm,80,Potong,Trim 3 sisi (3 potongan),3,potongan,50,60,180,75.000,75.000
+16-01-2026,01974,Percetakan Sentosa Tirta,Buku A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,50,300,2.400,250.000,250.000
+16-01-2026,01971,Resto Kreasi Mitra,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,2.000,40,120,75.000,240.000
+16-01-2026,01974,Percetakan Sentosa Tirta,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,50,60,180,75.000,75.000
+16-01-2026,01976,Katering Dharma Nirwana,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+16-01-2026,01973,Percetakan Karya,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis,1,garis creasing,2.000,50,50,100.000,100.000
+17-01-2026,01977,UD Rejeki Berkah,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+17-01-2026,01978,Percetakan Agung,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+17-01-2026,01977,UD Rejeki Berkah,Booklet A4 32 hal,21x29.7 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.000,250,250,100.000,500.000
+17-01-2026,01978,Percetakan Agung,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+19-01-2026,01980,Klinik Garuda Unggul,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+19-01-2026,01979,Salon Cahaya Kartika,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+19-01-2026,01980,Klinik Garuda Unggul,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+19-01-2026,01979,Salon Cahaya Kartika,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,500,315,315,100.000,157.500
+20-01-2026,01982,Bengkel Raya,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,7.500,30,90,75.000,675.000
+20-01-2026,01981,UD Cendana Teknik,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,50,60,180,75.000,75.000
+20-01-2026,01983,Toko Idaman,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+20-01-2026,01981,UD Cendana Teknik,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,50,300,1.800,250.000,250.000
+20-01-2026,01984,Percetakan Teknik Kencana,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+20-01-2026,01982,Bengkel Raya,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,7.500,200,200,100.000,1.500.000
+20-01-2026,01983,Toko Idaman,Brosur A4,21x29.7 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,4.000,225,225,100.000,900.000
+20-01-2026,01984,Percetakan Teknik Kencana,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,5.000,35,35,75.000,175.000
+21-01-2026,01986,CV Agung Tunas,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,400,1.500,1.650,250.000,660.000
+21-01-2026,01987,Apotek Cahaya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+21-01-2026,01986,CV Agung Tunas,Buku A5 192 hal,14.8x21 cm,192,Jahit Benang,Jahit benang 12 katern,12,katern,400,250,3.000,250.000,1.200.000
+22-01-2026,01988,Yayasan Sukses Raya,Booklet A4 16 hal,21x29.7 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+22-01-2026,01988,Yayasan Sukses Raya,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.000,100,200,150.000,200.000
+23-01-2026,01990,Koperasi Zamrud Berlian,Katalog A5 64 hal,14.8x21 cm,64,Lem,"Perfect binding, punggung 0.4 cm","0,4",cm tebal punggung,1.500,1.200,480,250.000,720.000
+23-01-2026,01989,CV Agung Tunas,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.500,70,70,150.000,175.000
+23-01-2026,01990,Koperasi Zamrud Berlian,Booklet A4 24 hal,21x29.7 cm,24,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+23-01-2026,01989,CV Agung Tunas,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+23-01-2026,01991,Toko Unggul Merdeka,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+23-01-2026,01991,Toko Unggul Merdeka,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+24-01-2026,01992,Sekolah Sejahtera Persada,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,250,115,345,150.000,150.000
+24-01-2026,01994,Bengkel Zamrud Pratama,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,500,50,150,75.000,75.000
+24-01-2026,01993,Bimbel Mandala Surya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+24-01-2026,01994,Bengkel Zamrud Pratama,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+24-01-2026,01993,Bimbel Mandala Surya,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,50,1.800,1.980,250.000,250.000
+24-01-2026,01992,Sekolah Sejahtera Persada,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,1.500,200,800,250.000,1.200.000
+26-01-2026,02001,Sekolah Victoria,Katalog A5 96 hal,14.8x21 cm,96,Wrapping,Bungkus plastik per eksemplar,1,pcs,250,315,315,100.000,100.000
+26-01-2026,01996,UD Bersama Mitra,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,100,1.800,1.080,250.000,250.000
+26-01-2026,01995,Sanken,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+26-01-2026,01999,Toko Kencana Cendana,Katalog A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+26-01-2026,01997,Sekolah Victoria,Brosur A4,21x29.7 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,300,90,270,150.000,150.000
+26-01-2026,01999,Toko Kencana Cendana,Katalog A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,150,1.800,1.260,250.000,250.000
+26-01-2026,01998,Sanken,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.500,70,70,150.000,175.000
+26-01-2026,01996,UD Bersama Mitra,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,100,60,180,75.000,75.000
+26-01-2026,02000,Klinik Maju Persada,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+26-01-2026,02001,Sekolah Victoria,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,250,250,1.500,250.000,375.000
+26-01-2026,01997,Sekolah Victoria,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,400,115,345,150.000,150.000
+26-01-2026,01998,Sanken,Booklet A5 48 hal,14.8x21 cm,48,Wrapping,Bungkus plastik per eksemplar,1,pcs,150,375,375,100.000,100.000
+27-01-2026,02002,Toko Cendana Mulia,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+27-01-2026,02008,Yayasan Kreasi Kencana,Katalog A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,1.500,1.200,720,250.000,1.080.000
+27-01-2026,02007,Hotel Sinar Persada,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,300,50,50,75.000,75.000
+27-01-2026,02003,Kampus Delta Lintas,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+27-01-2026,02002,Toko Cendana Mulia,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,750,55,55,100.000,100.000
+27-01-2026,02009,Klinik Zamrud Lestari,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+27-01-2026,02004,Toko Cendana Mulia,Booklet A5 32 hal,14.8x21 cm,32,Jahit Benang,Jahit benang 2 katern,2,katern,100,300,600,250.000,250.000
+27-01-2026,02006,Toko Cahaya Raya,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,200,300,2.400,250.000,480.000
+27-01-2026,02009,Klinik Zamrud Lestari,Booklet A4 32 hal,21x29.7 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,50,375,375,100.000,100.000
+27-01-2026,02005,Sekolah Victoria,Brosur A3,29.7x42 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,1.200,50,150,100.000,180.000
+27-01-2026,02007,Hotel Sinar Persada,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,300,65,130,100.000,100.000
+27-01-2026,02005,Sekolah Victoria,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+28-01-2026,02012,Percetakan Gunung Raya,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+28-01-2026,02011,Sekolah Kencana Merdeka,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,200,135,270,150.000,150.000
+28-01-2026,02010,Klinik Zamrud Lestari,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.500,50,50,100.000,100.000
+28-01-2026,02011,Sekolah Kencana Merdeka,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+28-01-2026,02012,Percetakan Gunung Raya,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,7.500,30,60,75.000,450.000
+28-01-2026,02010,Klinik Zamrud Lestari,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+29-01-2026,02014,UD Cendana Teknik,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.500,250,250,100.000,375.000
+29-01-2026,02013,Apotek Cendana Damai,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,300,90,180,150.000,150.000
+29-01-2026,02014,UD Cendana Teknik,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.200,50,50,100.000,160.000
+30-01-2026,02018,CV Rejeki Global,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,2.000,40,120,75.000,240.000
+30-01-2026,02015,Sanken,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,5.000,35,105,75.000,525.000
+30-01-2026,02016,Sanken,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+30-01-2026,02017,Percetakan Tunas Sukses,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,1.000,100,300,150.000,300.000
+30-01-2026,02016,Sanken,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,4.000,45,90,100.000,360.000
+30-01-2026,02017,Percetakan Tunas Sukses,Booklet A4 16 hal,21x29.7 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+30-01-2026,02015,Sanken,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+30-01-2026,02018,CV Rejeki Global,Buku A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,2.000,200,1.600,250.000,3.200.000
+30-01-2026,02019,Klinik Sukses Pratama,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+31-01-2026,02020,Yayasan Cahaya Kartika,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,100,300,2.400,250.000,250.000
+31-01-2026,02021,Toko Raya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+31-01-2026,02022,Salon Cahaya Kartika,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,3.200,50,100,100.000,320.000
+31-01-2026,02022,Salon Cahaya Kartika,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+02-02-2026,02024,Percetakan Sentosa Tirta,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+02-02-2026,02025,Yayasan Cahaya Persada,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+02-02-2026,02023,Salon Indah,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,300,65,65,100.000,100.000
+02-02-2026,02026,Sekolah Victoria,Booklet A5 24 hal,14.8x21 cm,24,Potong,Trim 3 sisi (3 potongan),3,potongan,400,50,150,75.000,75.000
+02-02-2026,02024,Percetakan Sentosa Tirta,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,500,50,100,75.000,75.000
+02-02-2026,02023,Salon Indah,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+02-02-2026,02026,Sekolah Victoria,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+03-02-2026,02030,PT Rejeki Cipta,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+03-02-2026,02028,Hotel Mandiri Cipta,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+03-02-2026,02029,PT Surya Djaya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.000,70,140,150.000,280.000
+03-02-2026,02027,Apotek Wijaya Cendana,Booklet A4 32 hal,21x29.7 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,250,315,315,100.000,100.000
+03-02-2026,02027,Apotek Wijaya Cendana,Booklet A4 32 hal,21x29.7 cm,32,Jahit Benang,Jahit benang 2 katern,2,katern,250,250,500,250.000,250.000
+04-02-2026,02037,Sekolah Buana,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.200,70,140,150.000,168.000
+04-02-2026,02036,Percetakan Gunung Raya,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+04-02-2026,02038,Toko Mandala Sukses,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.200,50,50,100.000,160.000
+04-02-2026,02032,Salon Idaman,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+04-02-2026,02033,Sanken,Brosur A3,29.7x42 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,10.000,200,200,100.000,2.000.000
+04-02-2026,02034,Percetakan Agung,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,200,1.800,1.080,250.000,250.000
+04-02-2026,02032,Salon Idaman,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+04-02-2026,02034,Percetakan Agung,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+04-02-2026,02035,Resto Bumi,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+04-02-2026,02031,Hotel Sinar Persada,Buku A5 128 hal,14.8x21 cm,128,Wrapping,Bungkus plastik per eksemplar,1,pcs,100,375,375,100.000,100.000
+04-02-2026,02038,Toko Mandala Sukses,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+04-02-2026,02033,Sanken,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,10.000,40,40,100.000,400.000
+04-02-2026,02031,Hotel Sinar Persada,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,100,1.800,1.260,250.000,250.000
+05-02-2026,02040,Klinik Optima Bina,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis,1,garis creasing,1.000,55,55,100.000,100.000
+05-02-2026,02039,PT Surya Merdeka,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+05-02-2026,02040,Klinik Optima Bina,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,500,65,65,100.000,100.000
+06-02-2026,02042,Apotek Sakti Pelita,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+06-02-2026,02043,Resto Samudra Karya,Booklet A4 24 hal,21x29.7 cm,24,Potong,Trim 3 sisi (3 potongan),3,potongan,100,60,180,75.000,75.000
+06-02-2026,02042,Apotek Sakti Pelita,Buku A5 192 hal,14.8x21 cm,192,Jahit Benang,Jahit benang 12 katern,12,katern,750,220,2.640,250.000,1.980.000
+06-02-2026,02043,Resto Samudra Karya,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,100,135,405,150.000,150.000
+06-02-2026,02041,Resto Berlian Tunas,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+07-02-2026,02045,Apotek Fajar,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+07-02-2026,02046,CV Yasa Gunung,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,4.000,45,45,100.000,180.000
+07-02-2026,02044,Resto Bumi,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+07-02-2026,02046,CV Yasa Gunung,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+07-02-2026,02044,Resto Bumi,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,150,1.800,1.260,250.000,250.000
+10-02-2026,02047,Toko Abadi,Katalog A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,1.500,1.200,840,250.000,1.260.000
+11-02-2026,02050,Yayasan Sakti Cendana,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,300,250,1.000,250.000,300.000
+11-02-2026,02049,Yayasan Sukses Raya,Brosur A4,21x29.7 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,5.000,225,225,100.000,1.125.000
+11-02-2026,02050,Yayasan Sakti Cendana,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+11-02-2026,02049,Yayasan Sukses Raya,Brosur A4,21x29.7 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,5.000,45,90,100.000,450.000
+12-02-2026,02052,Yayasan Cahaya Kartika,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.400,70,140,150.000,476.000
+12-02-2026,02051,Katering Pratama,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,500,250,1.000,250.000,500.000
+12-02-2026,02053,Percetakan Agung,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,1.500,40,40,75.000,75.000
+12-02-2026,02052,Yayasan Cahaya Kartika,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+12-02-2026,02054,Salon Cipta Sukses,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,300,50,50,75.000,75.000
+12-02-2026,02053,Percetakan Agung,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+12-02-2026,02054,Salon Cipta Sukses,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,300,315,315,100.000,100.000
+13-02-2026,02055,UD Cendana Teknik,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.500,50,50,100.000,100.000
+13-02-2026,02056,Klinik Bina Citra,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,500,1.500,900,250.000,450.000
+13-02-2026,02057,Salon Kreasi Tirta,Brosur 42x31.5,42x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.500,250,250,100.000,625.000
+13-02-2026,02056,Klinik Bina Citra,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,500,50,150,75.000,75.000
+13-02-2026,02055,UD Cendana Teknik,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,1.500,40,80,75.000,120.000
+13-02-2026,02058,Koperasi Asri Bangsa,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,200,135,270,150.000,150.000
+13-02-2026,02057,Salon Kreasi Tirta,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+16-02-2026,02061,UD Raya Berlian,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+16-02-2026,02060,Sekolah Unggul,Katalog A5 64 hal,14.8x21 cm,64,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+16-02-2026,02059,Apotek Fajar,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,500,250,1.250,250.000,625.000
+16-02-2026,02061,UD Raya Berlian,Booklet A5 48 hal,14.8x21 cm,48,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+16-02-2026,02059,Apotek Fajar,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.500,70,140,150.000,350.000
+16-02-2026,02060,Sekolah Unggul,Katalog A5 64 hal,14.8x21 cm,64,Lem,"Perfect binding, punggung 0.4 cm","0,4",cm tebal punggung,1.500,1.200,480,250.000,720.000
+17-02-2026,02062,Toko Kencana Cendana,Brosur A3,29.7x42 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,3.000,70,210,150.000,630.000
+17-02-2026,02063,Apotek Merdeka,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+18-02-2026,02064,Yayasan Sakti Cendana,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+18-02-2026,02064,Yayasan Sakti Cendana,Brosur A4,21x29.7 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,750,75,225,150.000,168.750
+19-02-2026,02065,Resto Rejeki,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,300,115,230,150.000,150.000
+19-02-2026,02068,Yayasan Sukses Raya,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+19-02-2026,02066,Resto Bumi,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis,1,garis creasing,7.500,40,40,100.000,300.000
+19-02-2026,02069,Sekolah Teknik Zamrud,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+19-02-2026,02067,Percetakan Sentosa Tirta,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+19-02-2026,02066,Resto Bumi,Brosur A3,29.7x42 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,7.500,200,200,100.000,1.500.000
+19-02-2026,02069,Sekolah Teknik Zamrud,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,4.000,45,45,100.000,180.000
+19-02-2026,02067,Percetakan Sentosa Tirta,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,7.500,55,55,150.000,412.500
+21-02-2026,02070,Sekolah Sejahtera Persada,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,1.200,40,40,75.000,75.000
+21-02-2026,02071,Hotel Makmur Global,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,100,300,1.500,250.000,250.000
+21-02-2026,02070,Sekolah Sejahtera Persada,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis,1,garis creasing,1.200,50,50,100.000,100.000
+21-02-2026,02071,Hotel Makmur Global,Katalog A5 80 hal,14.8x21 cm,80,Wrapping,Bungkus plastik per eksemplar,1,pcs,100,375,375,100.000,100.000
+23-02-2026,02077,Koperasi Sinar Global,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+23-02-2026,02073,UD Mandiri Cahaya,Brosur A5,14.8x21 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,4.000,45,90,100.000,360.000
+23-02-2026,02072,PT Asri Sejati,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.000,70,140,150.000,420.000
+23-02-2026,02075,Katering Pratama,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+23-02-2026,02074,Yayasan Mandiri Karya,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,400,115,345,150.000,150.000
+23-02-2026,02073,UD Mandiri Cahaya,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+23-02-2026,02074,Yayasan Mandiri Karya,Booklet A4 16 hal,21x29.7 cm,16,Wrapping,Bungkus plastik per eksemplar,1,pcs,400,315,315,100.000,126.000
+23-02-2026,02076,Sekolah Rejeki Bumi,Brosur A4,21x29.7 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,5.000,225,225,100.000,1.125.000
+23-02-2026,02072,PT Asri Sejati,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,3.000,40,40,75.000,120.000
+23-02-2026,02076,Sekolah Rejeki Bumi,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+23-02-2026,02077,Koperasi Sinar Global,Booklet A5 32 hal,14.8x21 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.000,250,250,100.000,500.000
+24-02-2026,02079,CV Delta Merdeka,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.400,50,50,100.000,170.000
+24-02-2026,02078,Resto Bumi,Katalog A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,300,1.500,1.050,250.000,315.000
+24-02-2026,02079,CV Delta Merdeka,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,1.000,220,2.200,250.000,2.200.000
+24-02-2026,02078,Resto Bumi,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis,1,garis creasing,300,65,65,100.000,100.000
+25-02-2026,02080,Toko Fajar Raya,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,300,315,315,100.000,100.000
+25-02-2026,02081,Apotek Teknik Fajar,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+25-02-2026,02080,Toko Fajar Raya,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,300,65,65,100.000,100.000
+25-02-2026,02081,Apotek Teknik Fajar,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+26-02-2026,02083,Resto Kreasi Mitra,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.000,100,200,150.000,200.000
+27-02-2026,02084,UD Cendana Teknik,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+28-02-2026,02085,Klinik Zamrud Persada,Booklet A5 32 hal,14.8x21 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,150,375,375,100.000,100.000
+28-02-2026,02085,Klinik Zamrud Persada,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,5.000,35,35,75.000,175.000
+02-03-2026,02087,Koperasi Zamrud Berlian,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,2.000,40,160,75.000,320.000
+02-03-2026,02086,Apotek Handal Garuda,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+02-03-2026,02087,Koperasi Zamrud Berlian,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+02-03-2026,02086,Apotek Handal Garuda,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,50,1.800,1.080,250.000,250.000
+02-03-2026,02088,Percetakan Agung,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.500,90,180,150.000,270.000
+02-03-2026,02089,Sekolah Buana,Brosur A4,21x29.7 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,5.000,45,90,100.000,450.000
+02-03-2026,02088,Percetakan Agung,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,750,1.320,792,250.000,594.000
+02-03-2026,02090,Sanken,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.500,90,180,150.000,270.000
+02-03-2026,02089,Sekolah Buana,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,5.000,65,130,150.000,650.000
+03-03-2026,02092,Percetakan Mulia Maju,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,300,50,100,75.000,75.000
+03-03-2026,02096,CV Mandiri Mitra,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+03-03-2026,02094,Sanken,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+03-03-2026,02096,CV Mandiri Mitra,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.400,50,50,100.000,170.000
+03-03-2026,02091,Bengkel Raya,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,300,65,65,100.000,100.000
+03-03-2026,02095,Salon Cendana,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+03-03-2026,02093,Sekolah Victoria,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,1.000,220,1.100,250.000,1.100.000
+03-03-2026,02091,Bengkel Raya,Booklet A5 48 hal,14.8x21 cm,48,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+03-03-2026,02097,UD Mandiri Cahaya,Katalog A5 80 hal,14.8x21 cm,80,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+03-03-2026,02092,Percetakan Mulia Maju,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+03-03-2026,02097,UD Mandiri Cahaya,Katalog A5 80 hal,14.8x21 cm,80,Lem,"Perfect binding, punggung 0.5 cm","0,5",cm tebal punggung,150,1.800,900,250.000,250.000
+03-03-2026,02095,Salon Cendana,Buku A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,1.000,220,1.320,250.000,1.320.000
+04-03-2026,02099,Koperasi Sinar Rejeki,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+04-03-2026,02100,Klinik Sinar Mandala,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis,1,garis creasing,1.200,50,50,100.000,100.000
+04-03-2026,02099,Koperasi Sinar Rejeki,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.400,50,50,100.000,170.000
+04-03-2026,02100,Klinik Sinar Mandala,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+04-03-2026,02098,Sanken,Buku A5 96 hal,14.8x21 cm,96,Wrapping,Bungkus plastik per eksemplar,1,pcs,750,275,275,100.000,206.250
+04-03-2026,02098,Sanken,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,750,1.320,792,250.000,594.000
+05-03-2026,02102,Apotek Wijaya Cendana,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,3.400,40,80,75.000,272.000
+05-03-2026,02104,Percetakan Agung,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+05-03-2026,02101,Kampus Gunung,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,7.500,55,55,150.000,412.500
+05-03-2026,02103,Hotel Prima Harapan,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,400,250,1.500,250.000,600.000
+05-03-2026,02102,Apotek Wijaya Cendana,Brosur A5,14.8x21 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,7.500,55,165,150.000,1.237.500
+06-03-2026,02106,Toko Kencana Cendana,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,4.000,45,45,100.000,180.000
+06-03-2026,02107,Sekolah Rejeki Bumi,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,7.500,55,55,150.000,412.500
+06-03-2026,02106,Toko Kencana Cendana,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+06-03-2026,02107,Sekolah Rejeki Bumi,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,7.500,40,40,100.000,300.000
+06-03-2026,02105,UD Berlian Rejeki,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+07-03-2026,02108,Sekolah Rejeki Bumi,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.000,100,200,150.000,200.000
+07-03-2026,02110,Bimbel Kreasi Handal,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.000,75,150,150.000,150.000
+07-03-2026,02108,Sekolah Rejeki Bumi,Booklet A5 32 hal,14.8x21 cm,32,Potong,Trim 3 sisi (3 potongan),3,potongan,300,50,150,75.000,75.000
+07-03-2026,02109,Toko Unggul Merdeka,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+07-03-2026,02110,Bimbel Kreasi Handal,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+07-03-2026,02109,Toko Unggul Merdeka,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,3.200,40,80,75.000,256.000
+09-03-2026,02112,Percetakan Tunas Sukses,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+09-03-2026,02111,Bengkel Raya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+09-03-2026,02113,Klinik Kreasi Pratama,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+09-03-2026,02112,Percetakan Tunas Sukses,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+09-03-2026,02113,Klinik Kreasi Pratama,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,750,45,45,75.000,75.000
+10-03-2026,02115,Sekolah Kartika Mandala,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,500,250,2.000,250.000,1.000.000
+10-03-2026,02116,Percetakan Sentosa Tirta,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+10-03-2026,02114,Toko Kencana Cendana,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+10-03-2026,02116,Percetakan Sentosa Tirta,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,200,300,1.800,250.000,360.000
+10-03-2026,02114,Toko Kencana Cendana,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+11-03-2026,02118,CV Agung Tunas,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,3.000,40,160,75.000,480.000
+11-03-2026,02118,CV Agung Tunas,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+12-03-2026,02125,Resto Gemilang Anugerah,Brosur A4,21x29.7 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,300,315,315,100.000,100.000
+12-03-2026,02119,Resto Pratama Anggun,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,200,135,405,150.000,150.000
+12-03-2026,02124,Sekolah Sejahtera Persada,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,500,1.500,1.350,250.000,675.000
+12-03-2026,02121,Resto Yasa,Brosur A3,29.7x42 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,2.000,70,210,150.000,420.000
+12-03-2026,02119,Resto Pratama Anggun,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,1.500,40,160,75.000,240.000
+12-03-2026,02123,Salon Cahaya Kartika,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.400,50,50,100.000,170.000
+12-03-2026,02122,Koperasi Persada Karya,Booklet A4 16 hal,21x29.7 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,500,50,150,75.000,75.000
+12-03-2026,02124,Sekolah Sejahtera Persada,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,500,250,2.500,250.000,1.250.000
+12-03-2026,02123,Salon Cahaya Kartika,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,3.400,40,40,75.000,136.000
+12-03-2026,02122,Koperasi Persada Karya,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+13-03-2026,02126,Toko Mandala Sukses,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,3.000,50,150,100.000,450.000
+13-03-2026,02127,CV Berlian Kreasi,Katalog A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,750,45,135,75.000,101.250
+13-03-2026,02126,Toko Mandala Sukses,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,500,115,345,150.000,172.500
+13-03-2026,02128,Resto Berlian Tunas,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+13-03-2026,02127,CV Berlian Kreasi,Katalog A5 128 hal,14.8x21 cm,128,Wrapping,Bungkus plastik per eksemplar,1,pcs,750,275,275,100.000,206.250
+14-03-2026,02129,Koperasi Idaman Delta,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,5.000,65,130,150.000,650.000
+14-03-2026,02129,Koperasi Idaman Delta,Booklet A5 48 hal,14.8x21 cm,48,Wrapping,Bungkus plastik per eksemplar,1,pcs,150,375,375,100.000,100.000
+16-03-2026,02131,Toko Yasa Mega,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,5.000,225,225,100.000,1.125.000
+16-03-2026,02130,Percetakan Agung,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.400,70,140,150.000,476.000
+16-03-2026,02131,Toko Yasa Mega,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+17-03-2026,02132,Yayasan Merdeka Maju,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+17-03-2026,02133,Percetakan Persada,Booklet A5 24 hal,14.8x21 cm,24,Wrapping,Bungkus plastik per eksemplar,1,pcs,150,375,375,100.000,100.000
+17-03-2026,02132,Yayasan Merdeka Maju,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,300,65,65,100.000,100.000
+17-03-2026,02133,Percetakan Persada,Booklet A5 24 hal,14.8x21 cm,24,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+18-03-2026,02135,Hotel Maju Mulia,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+18-03-2026,02134,Yayasan Prima Makmur,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,2.000,40,120,75.000,240.000
+18-03-2026,02134,Yayasan Prima Makmur,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.200,50,50,100.000,160.000
+19-03-2026,02137,Kampus Pratama,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.000,250,250,100.000,500.000
+19-03-2026,02136,PT Surya Djaya,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+19-03-2026,02137,Kampus Pratama,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+20-03-2026,02138,PT Rejeki Cipta,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.000,75,150,150.000,150.000
+20-03-2026,02139,Apotek Merdeka Teknik,Buku A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,1.500,200,1.200,250.000,1.800.000
+20-03-2026,02140,PT Rejeki Cipta,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,300,1.500,1.350,250.000,405.000
+20-03-2026,02139,Apotek Merdeka Teknik,Booklet A5 32 hal,14.8x21 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.000,250,250,100.000,500.000
+20-03-2026,02140,PT Rejeki Cipta,Buku A5 160 hal,14.8x21 cm,160,Wrapping,Bungkus plastik per eksemplar,1,pcs,300,315,315,100.000,100.000
+23-03-2026,02141,Klinik Idaman Nirwana,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+23-03-2026,02141,Klinik Idaman Nirwana,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+24-03-2026,02142,Katering Pratama,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,300,90,180,150.000,150.000
+25-03-2026,02147,Toko Kencana Cendana,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.200,50,50,100.000,160.000
+25-03-2026,02145,Hotel Sinar Persada,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+25-03-2026,02146,UD Makmur Elok,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,250,1.500,1.350,250.000,337.500
+25-03-2026,02148,Koperasi Global Bersama,Buku A5 192 hal,14.8x21 cm,192,Jahit Benang,Jahit benang 12 katern,12,katern,1.000,220,2.640,250.000,2.640.000
+25-03-2026,02150,Katering Pelita Citra,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,150,300,1.500,250.000,250.000
+25-03-2026,02149,Yayasan Cahaya Kartika,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.400,70,140,150.000,476.000
+25-03-2026,02147,Toko Kencana Cendana,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,7.500,55,110,150.000,825.000
+25-03-2026,02150,Katering Pelita Citra,Katalog A5 80 hal,14.8x21 cm,80,Wrapping,Bungkus plastik per eksemplar,1,pcs,150,375,375,100.000,100.000
+25-03-2026,02145,Hotel Sinar Persada,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis,1,garis creasing,1.200,50,50,100.000,100.000
+25-03-2026,02149,Yayasan Cahaya Kartika,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,3.400,40,160,75.000,544.000
+26-03-2026,02151,Klinik Asri Buana,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,10.000,30,90,75.000,900.000
+27-03-2026,02153,Toko Anugerah Global,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+27-03-2026,02154,Sanken,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,300,1.500,1.650,250.000,495.000
+27-03-2026,02155,UD Raya Berlian,Katalog A5 64 hal,14.8x21 cm,64,Lem,"Perfect binding, punggung 0.4 cm","0,4",cm tebal punggung,150,1.800,720,250.000,250.000
+27-03-2026,02154,Sanken,Buku A5 192 hal,14.8x21 cm,192,Potong,Trim 3 sisi (3 potongan),3,potongan,300,50,150,75.000,75.000
+28-03-2026,02156,Apotek Cendana Damai,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,150,1.800,1.620,250.000,250.000
+28-03-2026,02157,Klinik Zamrud Lestari,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+28-03-2026,02156,Apotek Cendana Damai,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,150,300,3.000,250.000,450.000
+30-03-2026,02163,Apotek Mega Kreasi,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,100,1.800,1.260,250.000,250.000
+30-03-2026,02162,UD Rejeki Berkah,Booklet A5 32 hal,14.8x21 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+30-03-2026,02160,Sanken,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.200,250,250,100.000,300.000
+30-03-2026,02161,Kampus Pratama,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+30-03-2026,02160,Sanken,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+30-03-2026,02159,Bimbel Zamrud Optima,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+30-03-2026,02162,UD Rejeki Berkah,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,150,1.800,1.620,250.000,250.000
+30-03-2026,02158,Bengkel Raya,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+30-03-2026,02163,Apotek Mega Kreasi,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,100,60,180,75.000,75.000
+30-03-2026,02158,Bengkel Raya,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+31-03-2026,02168,CV Delta Merdeka,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+31-03-2026,02169,Yayasan Merdeka Maju,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+31-03-2026,02167,Toko Damai,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+31-03-2026,02165,Toko Mulia,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,250,115,345,150.000,150.000
+31-03-2026,02169,Yayasan Merdeka Maju,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,500,50,50,75.000,75.000
+31-03-2026,02166,Hotel Prima Harapan,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,10.000,55,110,150.000,1.100.000
+31-03-2026,02164,Klinik Zamrud Lestari,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+31-03-2026,02166,Hotel Prima Harapan,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,2.500,40,120,75.000,300.000
+31-03-2026,02165,Toko Mulia,Booklet A4 32 hal,21x29.7 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,250,315,315,100.000,100.000
+01-04-2026,02172,Toko Kencana Cendana,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+01-04-2026,02171,Sekolah Sentosa Karya,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,2.000,40,40,75.000,80.000
+01-04-2026,02171,Sekolah Sentosa Karya,Buku A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,400,250,2.000,250.000,800.000
+03-04-2026,02173,Hotel Prima Harapan,Brosur A3,29.7x42 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,3.200,70,210,150.000,672.000
+03-04-2026,02174,Hotel Utama Jaya,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,50,300,2.400,250.000,250.000
+04-04-2026,02175,Sekolah Kartika Mandala,Brosur A4,21x29.7 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,500,315,315,100.000,157.500
+04-04-2026,02176,Klinik Kreasi Pratama,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,3.000,40,120,75.000,360.000
+04-04-2026,02179,Hotel Makmur Sentosa,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,200,300,1.500,250.000,300.000
+04-04-2026,02177,Klinik Zamrud Lestari,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+04-04-2026,02179,Hotel Makmur Sentosa,Katalog A5 80 hal,14.8x21 cm,80,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+04-04-2026,02177,Klinik Zamrud Lestari,Booklet A5 48 hal,14.8x21 cm,48,Potong,Trim 3 sisi (3 potongan),3,potongan,100,60,180,75.000,75.000
+04-04-2026,02175,Sekolah Kartika Mandala,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis,1,garis creasing,500,65,65,100.000,100.000
+04-04-2026,02176,Klinik Kreasi Pratama,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.500,70,70,150.000,175.000
+06-04-2026,02181,CV Agung Tunas,Brosur A4,21x29.7 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,2.000,50,100,100.000,200.000
+06-04-2026,02183,Katering Kreasi Samudra,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+06-04-2026,02180,Percetakan Sejati,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,100,60,180,75.000,75.000
+06-04-2026,02182,Katering Pratama,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+06-04-2026,02183,Katering Kreasi Samudra,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,4.000,45,45,100.000,180.000
+06-04-2026,02182,Katering Pratama,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,200,1.800,1.260,250.000,252.000
+06-04-2026,02180,Percetakan Sejati,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,100,1.800,1.080,250.000,250.000
+06-04-2026,02181,CV Agung Tunas,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.000,70,140,150.000,280.000
+07-04-2026,02185,Klinik Optima Bina,Brosur A5,14.8x21 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,1.500,50,150,100.000,225.000
+07-04-2026,02185,Klinik Optima Bina,Brosur A5,14.8x21 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,1.500,70,210,150.000,315.000
+08-04-2026,02188,Hotel Wijaya Makmur,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,2.000,90,270,150.000,540.000
+08-04-2026,02187,Sekolah Victoria,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+08-04-2026,02188,Hotel Wijaya Makmur,Booklet A4 24 hal,21x29.7 cm,24,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.000,250,250,100.000,500.000
+09-04-2026,02189,Toko Mandala Sukses,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,1.000,45,90,75.000,90.000
+09-04-2026,02190,CV Rejeki Global,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,300,250,1.250,250.000,375.000
+09-04-2026,02189,Toko Mandala Sukses,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.000,75,75,150.000,150.000
+10-04-2026,02192,Klinik Mitra Elok,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,150,300,2.400,250.000,360.000
+10-04-2026,02191,Kampus Pratama,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+10-04-2026,02192,Klinik Mitra Elok,Katalog A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+10-04-2026,02191,Kampus Pratama,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,500,50,200,75.000,100.000
+11-04-2026,02193,Toko Kencana Cendana,Brosur A4,21x29.7 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,1.000,75,225,150.000,225.000
+11-04-2026,02193,Toko Kencana Cendana,Brosur A4,21x29.7 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,1.000,55,165,100.000,165.000
+13-04-2026,02194,Koperasi Sinar Global,Brosur 42x31.5,42x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,750,275,275,100.000,206.250
+13-04-2026,02196,CV Damai Abadi,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.400,50,50,100.000,170.000
+13-04-2026,02195,Percetakan Teknik Kencana,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+13-04-2026,02196,CV Damai Abadi,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,3.400,250,250,100.000,850.000
+13-04-2026,02194,Koperasi Sinar Global,Katalog A5 80 hal,14.8x21 cm,80,Potong,Trim 3 sisi (3 potongan),3,potongan,300,50,150,75.000,75.000
+13-04-2026,02195,Percetakan Teknik Kencana,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+14-04-2026,02199,Sekolah Victoria,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,200,135,270,150.000,150.000
+14-04-2026,02197,Sekolah Bumi Buana,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,10.000,40,40,100.000,400.000
+14-04-2026,02198,Apotek Wijaya,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,200,135,270,150.000,150.000
+14-04-2026,02199,Sekolah Victoria,Booklet A4 24 hal,21x29.7 cm,24,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+14-04-2026,02197,Sekolah Bumi Buana,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+15-04-2026,02200,PT Surya Merdeka,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,7.500,55,55,150.000,412.500
+15-04-2026,02203,PT Surya Merdeka,Katalog A5 80 hal,14.8x21 cm,80,Lem,"Perfect binding, punggung 0.5 cm","0,5",cm tebal punggung,100,1.800,900,250.000,250.000
+15-04-2026,02202,Salon Idaman,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+15-04-2026,02201,Hotel Sinar Persada,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,7.500,55,55,150.000,412.500
+15-04-2026,02200,PT Surya Merdeka,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,7.500,30,60,75.000,450.000
+15-04-2026,02203,PT Surya Merdeka,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,750,45,90,75.000,75.000
+15-04-2026,02202,Salon Idaman,Booklet A5 16 hal,14.8x21 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,50,60,180,75.000,75.000
+15-04-2026,02201,Hotel Sinar Persada,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,7.500,40,40,100.000,300.000
+16-04-2026,02204,Apotek Wijaya Cendana,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,100,300,1.200,250.000,250.000
+17-04-2026,02205,Yayasan Sakti Cendana,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,1.500,1.200,720,250.000,1.080.000
+17-04-2026,02206,Kampus Delta Lintas,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,3.000,40,40,75.000,120.000
+17-04-2026,02205,Yayasan Sakti Cendana,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+17-04-2026,02206,Kampus Delta Lintas,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+18-04-2026,02208,Hotel Makmur Sentosa,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.000,70,140,150.000,280.000
+18-04-2026,02210,Toko Abadi,Katalog A5 80 hal,14.8x21 cm,80,Lem,"Perfect binding, punggung 0.5 cm","0,5",cm tebal punggung,300,1.500,750,250.000,250.000
+18-04-2026,02213,Resto Bumi,Booklet A4 16 hal,21x29.7 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,100,60,180,75.000,75.000
+18-04-2026,02209,CV Yasa Gunung,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,1.500,1.200,1.320,250.000,1.980.000
+18-04-2026,02211,Sekolah Victoria,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,250,250,2.500,250.000,625.000
+18-04-2026,02213,Resto Bumi,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+18-04-2026,02211,Sekolah Victoria,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,250,50,150,75.000,75.000
+18-04-2026,02207,UD Optima Elok,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+18-04-2026,02212,PT Surya Djaya,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,300,90,270,150.000,150.000
+18-04-2026,02208,Hotel Makmur Sentosa,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,2.000,40,40,75.000,80.000
+18-04-2026,02207,UD Optima Elok,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,10.000,40,40,100.000,400.000
+18-04-2026,02210,Toko Abadi,Katalog A5 80 hal,14.8x21 cm,80,Potong,Trim 3 sisi (3 potongan),3,potongan,300,50,150,75.000,75.000
+18-04-2026,02209,CV Yasa Gunung,Buku A5 192 hal,14.8x21 cm,192,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+20-04-2026,02214,Yayasan Prima Makmur,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,1.000,45,45,75.000,75.000
+20-04-2026,02216,Resto Lestari Elok,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,1.500,1.200,1.320,250.000,1.980.000
+20-04-2026,02215,PT Handal Nirwana,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.000,75,75,150.000,150.000
+20-04-2026,02214,Yayasan Prima Makmur,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.000,75,150,150.000,150.000
+20-04-2026,02215,PT Handal Nirwana,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,1.000,45,90,75.000,90.000
+20-04-2026,02216,Resto Lestari Elok,Buku A5 192 hal,14.8x21 cm,192,Jahit Benang,Jahit benang 12 katern,12,katern,1.500,200,2.400,250.000,3.600.000
+21-04-2026,02218,Apotek Teknik Fajar,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.500,70,140,150.000,210.000
+21-04-2026,02217,Bimbel Mandala Surya,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,200,300,1.200,250.000,250.000
+21-04-2026,02218,Apotek Teknik Fajar,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.500,250,250,100.000,375.000
+21-04-2026,02217,Bimbel Mandala Surya,Katalog A5 64 hal,14.8x21 cm,64,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+22-04-2026,02219,Toko Raya,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,300,115,230,150.000,150.000
+22-04-2026,02219,Toko Raya,Booklet A4 24 hal,21x29.7 cm,24,Potong,Trim 3 sisi (3 potongan),3,potongan,300,50,150,75.000,75.000
+23-04-2026,02220,CV Yasa Gunung,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+23-04-2026,02220,CV Yasa Gunung,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.500,90,180,150.000,270.000
+24-04-2026,02221,Kampus Teknik Sukses,Booklet A5 16 hal,14.8x21 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+24-04-2026,02222,Yayasan Sukses Raya,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis,1,garis creasing,500,65,65,100.000,100.000
+24-04-2026,02221,Kampus Teknik Sukses,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+25-04-2026,02223,Yayasan Sukses Idaman,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+25-04-2026,02223,Yayasan Sukses Idaman,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+27-04-2026,02224,PT Asri Sejati,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+27-04-2026,02224,PT Asri Sejati,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.000,250,250,100.000,500.000
+28-04-2026,02227,UD Mandiri Cahaya,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,1.500,1.200,720,250.000,1.080.000
+28-04-2026,02225,Sanken,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.000,50,50,100.000,100.000
+28-04-2026,02229,Sekolah Sentosa Persada,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.500,50,50,100.000,125.000
+28-04-2026,02228,UD Cendana Teknik,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,7.500,55,165,150.000,1.237.500
+28-04-2026,02229,Sekolah Sentosa Persada,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,7.500,55,55,150.000,412.500
+28-04-2026,02226,Resto Gemilang Anugerah,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,750,1.320,1.188,250.000,891.000
+28-04-2026,02225,Sanken,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+28-04-2026,02226,Resto Gemilang Anugerah,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,750,220,2.200,250.000,1.650.000
+28-04-2026,02228,UD Cendana Teknik,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+29-04-2026,02232,Klinik Zamrud Lestari,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.500,70,140,150.000,350.000
+29-04-2026,02230,PT Surya Djaya,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+29-04-2026,02232,Klinik Zamrud Lestari,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.500,250,250,100.000,625.000
+29-04-2026,02231,Resto Lestari Elok,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+30-04-2026,02239,Kampus Delta Lintas,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,400,250,1.000,250.000,400.000
+30-04-2026,02233,PT Makmur Global,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+30-04-2026,02234,Sekolah Unggul,Brosur A3,29.7x42 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,5.000,45,135,100.000,675.000
+30-04-2026,02239,Kampus Delta Lintas,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,750,75,150,150.000,150.000
+30-04-2026,02238,Hotel Bersama Cahaya,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,7.500,55,110,150.000,825.000
+30-04-2026,02236,PT Handal Nirwana,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,1.500,200,1.000,250.000,1.500.000
+30-04-2026,02237,Resto Berlian Tunas,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+30-04-2026,02238,Hotel Bersama Cahaya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,5.000,65,130,150.000,650.000
+30-04-2026,02233,PT Makmur Global,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+30-04-2026,02234,Sekolah Unggul,Brosur A3,29.7x42 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,5.000,65,195,150.000,975.000
+30-04-2026,02237,Resto Berlian Tunas,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.400,50,50,100.000,170.000
+01-05-2026,02244,Klinik Sinar Mandala,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,750,45,90,75.000,75.000
+01-05-2026,02240,Sekolah Victoria,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+01-05-2026,02244,Klinik Sinar Mandala,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+01-05-2026,02245,Toko Fajar Raya,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,1.500,50,100,100.000,150.000
+01-05-2026,02242,Sanken,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,7.500,55,55,150.000,412.500
+01-05-2026,02246,Apotek Mega Kreasi,Buku A5 192 hal,14.8x21 cm,192,Jahit Benang,Jahit benang 12 katern,12,katern,1.500,200,2.400,250.000,3.600.000
+01-05-2026,02241,Hotel Sakti Surya,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,300,50,50,75.000,75.000
+01-05-2026,02246,Apotek Mega Kreasi,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,7.500,40,40,100.000,300.000
+01-05-2026,02241,Hotel Sakti Surya,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,100,1.800,1.260,250.000,250.000
+01-05-2026,02243,Katering Elok Anggun,Brosur A3,29.7x42 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,3.000,250,250,100.000,750.000
+01-05-2026,02243,Katering Elok Anggun,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+01-05-2026,02245,Toko Fajar Raya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.500,70,140,150.000,210.000
+01-05-2026,02240,Sekolah Victoria,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,4.000,45,45,100.000,180.000
+02-05-2026,02247,Yayasan Cahaya Kartika,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis,1,garis creasing,10.000,40,40,100.000,400.000
+02-05-2026,02247,Yayasan Cahaya Kartika,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,2.500,40,40,75.000,100.000
+04-05-2026,02248,Yayasan Sukses Raya,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+04-05-2026,02250,Sanken,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+04-05-2026,02249,Hotel Mandiri Cipta,Brosur A4,21x29.7 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,3.400,50,100,100.000,340.000
+04-05-2026,02251,PT Rejeki Cipta,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+04-05-2026,02249,Hotel Mandiri Cipta,Brosur A3,29.7x42 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,3.400,50,150,100.000,510.000
+04-05-2026,02251,PT Rejeki Cipta,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.000,75,75,150.000,150.000
+04-05-2026,02250,Sanken,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.400,50,50,100.000,170.000
+05-05-2026,02254,Klinik Zamrud Persada,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,1.200,50,100,100.000,120.000
+05-05-2026,02252,Percetakan Sentosa Tirta,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+05-05-2026,02254,Klinik Zamrud Persada,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,1.200,40,80,75.000,96.000
+05-05-2026,02255,UD Abadi Bumi,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+05-05-2026,02252,Percetakan Sentosa Tirta,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.000,50,50,100.000,100.000
+05-05-2026,02253,Percetakan Mulia Maju,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,500,90,270,150.000,150.000
+05-05-2026,02255,UD Abadi Bumi,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,2.000,40,80,75.000,160.000
+05-05-2026,02253,Percetakan Mulia Maju,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,500,65,195,100.000,100.000
+06-05-2026,02256,Percetakan Teknik Kencana,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+06-05-2026,02257,Bengkel Raya,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+07-05-2026,02258,Sanken,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,7.500,55,110,150.000,825.000
+07-05-2026,02259,Sekolah Bumi Buana,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.000,70,140,150.000,280.000
+08-05-2026,02263,UD Maju Sinar,Brosur A4,21x29.7 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,1.200,50,100,100.000,120.000
+08-05-2026,02261,Toko Kencana Cendana,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,3.400,250,250,100.000,850.000
+08-05-2026,02263,UD Maju Sinar,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.200,70,140,150.000,168.000
+08-05-2026,02261,Toko Kencana Cendana,Buku A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,300,250,2.000,250.000,600.000
+08-05-2026,02260,PT Surya Djaya,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,300,50,50,75.000,75.000
+09-05-2026,02264,Salon Cipta Sukses,Booklet A4 16 hal,21x29.7 cm,16,Wrapping,Bungkus plastik per eksemplar,1,pcs,50,375,375,100.000,100.000
+09-05-2026,02265,Bengkel Cipta,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,200,1.800,1.080,250.000,250.000
+09-05-2026,02264,Salon Cipta Sukses,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+11-05-2026,02266,Yayasan Sukses Idaman,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+11-05-2026,02268,Sekolah Sejahtera Persada,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.500,70,140,150.000,210.000
+11-05-2026,02267,Yayasan Bintang Sinar,Buku A5 192 hal,14.8x21 cm,192,Wrapping,Bungkus plastik per eksemplar,1,pcs,750,275,275,100.000,206.250
+11-05-2026,02266,Yayasan Sukses Idaman,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,4.000,45,45,100.000,180.000
+11-05-2026,02268,Sekolah Sejahtera Persada,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,400,1.500,1.050,250.000,420.000
+11-05-2026,02267,Yayasan Bintang Sinar,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+13-05-2026,02269,Resto Pratama Anggun,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+13-05-2026,02270,Sekolah Rejeki Bumi,Buku A5 192 hal,14.8x21 cm,192,Potong,Trim 3 sisi (3 potongan),3,potongan,400,50,150,75.000,75.000
+13-05-2026,02269,Resto Pratama Anggun,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,500,50,100,75.000,75.000
+13-05-2026,02270,Sekolah Rejeki Bumi,Buku A5 192 hal,14.8x21 cm,192,Jahit Benang,Jahit benang 12 katern,12,katern,400,250,3.000,250.000,1.200.000
+14-05-2026,02272,PT Kencana Bintang,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.400,70,140,150.000,476.000
+14-05-2026,02273,Bimbel Kreasi Handal,Booklet A4 16 hal,21x29.7 cm,16,Wrapping,Bungkus plastik per eksemplar,1,pcs,400,315,315,100.000,126.000
+14-05-2026,02271,Hotel Prima Harapan,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,750,100,300,150.000,225.000
+14-05-2026,02273,Bimbel Kreasi Handal,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+14-05-2026,02271,Hotel Prima Harapan,Booklet A4 16 hal,21x29.7 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,750,45,135,75.000,101.250
+15-05-2026,02275,Yayasan Sukses Raya,Brosur 42x31.5,42x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,750,275,275,100.000,206.250
+15-05-2026,02276,Klinik Nusa Bintang,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.500,50,50,100.000,125.000
+15-05-2026,02277,Apotek Fajar,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+15-05-2026,02274,Toko Kencana Cendana,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+15-05-2026,02275,Yayasan Sukses Raya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,750,75,150,150.000,150.000
+15-05-2026,02276,Klinik Nusa Bintang,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.500,70,70,150.000,175.000
+15-05-2026,02274,Toko Kencana Cendana,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,10.000,200,200,100.000,2.000.000
+15-05-2026,02277,Apotek Fajar,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.200,70,140,150.000,168.000
+16-05-2026,02279,Resto Berlian Tunas,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.000,100,200,150.000,200.000
+16-05-2026,02278,Kampus Mandala Gemilang,Brosur A4,21x29.7 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,1.500,70,210,150.000,315.000
+16-05-2026,02280,Sekolah Victoria,Booklet A5 24 hal,14.8x21 cm,24,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+16-05-2026,02280,Sekolah Victoria,Katalog A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,100,1.800,1.080,250.000,250.000
+18-05-2026,02283,Yayasan Merdeka Maju,Katalog A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+18-05-2026,02281,Yayasan Merdeka Maju,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,500,65,130,100.000,100.000
+18-05-2026,02282,Klinik Zamrud Persada,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+18-05-2026,02281,Yayasan Merdeka Maju,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+18-05-2026,02283,Yayasan Merdeka Maju,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,150,300,2.400,250.000,360.000
+19-05-2026,02284,Apotek Teknik Fajar,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,1.500,70,210,150.000,315.000
+20-05-2026,02285,Hotel Makmur Sentosa,Katalog A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,1.000,1.320,924,250.000,924.000
+20-05-2026,02285,Hotel Makmur Sentosa,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,100,1.800,1.080,250.000,250.000
+21-05-2026,02286,Percetakan Sejati,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.500,70,140,150.000,350.000
+21-05-2026,02286,Percetakan Sejati,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,2.500,40,80,75.000,200.000
+22-05-2026,02287,Percetakan Agung,Brosur A5,14.8x21 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,500,90,270,150.000,150.000
+22-05-2026,02287,Percetakan Agung,Buku A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,500,250,1.500,250.000,750.000
+23-05-2026,02288,Yayasan Mandala Kreasi,Booklet A4 32 hal,21x29.7 cm,32,Jahit Benang,Jahit benang 2 katern,2,katern,1.000,220,440,250.000,440.000
+23-05-2026,02288,Yayasan Mandala Kreasi,Booklet A4 32 hal,21x29.7 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+25-05-2026,02289,Yayasan Cahaya Kartika,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+25-05-2026,02289,Yayasan Cahaya Kartika,Brosur A4,21x29.7 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,750,275,275,100.000,206.250
+26-05-2026,02294,CV Satria Nirwana,Katalog A5 64 hal,14.8x21 cm,64,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+26-05-2026,02292,Yayasan Sukses Idaman,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.000,50,50,100.000,150.000
+26-05-2026,02291,Koperasi Mandala Sentosa,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,2.000,50,100,100.000,200.000
+26-05-2026,02290,CV Fajar Zamrud,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,4.000,35,70,75.000,280.000
+26-05-2026,02293,Hotel Prima Harapan,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.400,70,140,150.000,476.000
+26-05-2026,02291,Koperasi Mandala Sentosa,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.000,70,140,150.000,280.000
+26-05-2026,02292,Yayasan Sukses Idaman,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,10.000,55,110,150.000,1.100.000
+26-05-2026,02293,Hotel Prima Harapan,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,3.400,50,100,100.000,340.000
+26-05-2026,02290,CV Fajar Zamrud,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+26-05-2026,02294,CV Satria Nirwana,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,150,300,1.200,250.000,250.000
+27-05-2026,02296,Klinik Mitra Elok,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,300,250,1.000,250.000,300.000
+27-05-2026,02297,Hotel Makmur Sentosa,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+27-05-2026,02296,Klinik Mitra Elok,Katalog A5 64 hal,14.8x21 cm,64,Wrapping,Bungkus plastik per eksemplar,1,pcs,300,315,315,100.000,100.000
+27-05-2026,02298,Sekolah Victoria,Booklet A5 24 hal,14.8x21 cm,24,Wrapping,Bungkus plastik per eksemplar,1,pcs,500,315,315,100.000,157.500
+27-05-2026,02295,Sekolah Mitra Makmur,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,300,115,230,150.000,150.000
+27-05-2026,02298,Sekolah Victoria,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+27-05-2026,02295,Sekolah Mitra Makmur,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,1.500,40,40,75.000,75.000
+28-05-2026,02305,Hotel Makmur Sentosa,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+28-05-2026,02301,Bengkel Raya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+28-05-2026,02306,Resto Jaya Mitra,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,300,250,1.000,250.000,300.000
+28-05-2026,02303,Katering Elok Anggun,Booklet A5 24 hal,14.8x21 cm,24,Potong,Trim 3 sisi (3 potongan),3,potongan,500,50,150,75.000,75.000
+28-05-2026,02299,Apotek Cahaya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+28-05-2026,02300,Toko Idaman,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,150,300,3.000,250.000,450.000
+28-05-2026,02302,Sekolah Sejahtera Persada,Katalog A5 80 hal,14.8x21 cm,80,Potong,Trim 3 sisi (3 potongan),3,potongan,300,50,150,75.000,75.000
+28-05-2026,02304,CV Elok Pelita,Brosur A4,21x29.7 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,500,65,130,100.000,100.000
+28-05-2026,02300,Toko Idaman,Booklet A5 48 hal,14.8x21 cm,48,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+28-05-2026,02303,Katering Elok Anggun,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+28-05-2026,02302,Sekolah Sejahtera Persada,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,300,250,1.250,250.000,375.000
+28-05-2026,02304,CV Elok Pelita,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+28-05-2026,02306,Resto Jaya Mitra,Katalog A5 64 hal,14.8x21 cm,64,Wrapping,Bungkus plastik per eksemplar,1,pcs,300,315,315,100.000,100.000
+29-05-2026,02307,Bengkel Raya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,1.500,70,210,150.000,315.000
+29-05-2026,02311,Klinik Zamrud Lestari,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+29-05-2026,02310,PT Surya Djaya,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,10.000,40,40,100.000,400.000
+29-05-2026,02308,UD Raya Berlian,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+29-05-2026,02310,PT Surya Djaya,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+29-05-2026,02309,Sanken,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+29-05-2026,02307,Bengkel Raya,Brosur A3,29.7x42 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,1.500,50,150,100.000,225.000
+29-05-2026,02311,Klinik Zamrud Lestari,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+29-05-2026,02308,UD Raya Berlian,Brosur A5,14.8x21 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,4.000,45,135,100.000,540.000
+30-05-2026,02313,Resto Berlian Tunas,Katalog A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,100,1.800,1.080,250.000,250.000
+01-06-2026,02314,Sekolah Rejeki Bumi,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+01-06-2026,02317,Apotek Mandala,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,500,315,315,100.000,157.500
+01-06-2026,02315,Hotel Wijaya Makmur,Buku A5 128 hal,14.8x21 cm,128,Wrapping,Bungkus plastik per eksemplar,1,pcs,250,315,315,100.000,100.000
+01-06-2026,02314,Sekolah Rejeki Bumi,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+01-06-2026,02315,Hotel Wijaya Makmur,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,250,1.500,1.050,250.000,262.500
+01-06-2026,02317,Apotek Mandala,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+01-06-2026,02316,Kampus Mandala Gemilang,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,5.000,45,90,100.000,450.000
+01-06-2026,02316,Kampus Mandala Gemilang,Brosur 42x31.5,42x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,5.000,225,225,100.000,1.125.000
+02-06-2026,02318,CV Yasa Gunung,Brosur A3,29.7x42 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,750,75,225,150.000,168.750
+03-06-2026,02321,Bengkel Dharma,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+03-06-2026,02319,Klinik Zamrud Persada,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,200,135,405,150.000,150.000
+03-06-2026,02320,Sekolah Rejeki Bumi,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,10.000,55,110,150.000,1.100.000
+03-06-2026,02321,Bengkel Dharma,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,200,1.800,1.080,250.000,250.000
+03-06-2026,02320,Sekolah Rejeki Bumi,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,2.000,200,1.000,250.000,2.000.000
+04-06-2026,02323,Resto Sukses Bina,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,750,45,135,75.000,101.250
+04-06-2026,02326,Apotek Mega Kreasi,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+04-06-2026,02325,PT Handal Nirwana,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,100,300,3.000,250.000,300.000
+04-06-2026,02324,Sekolah Buana,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,7.500,55,55,150.000,412.500
+04-06-2026,02322,Hotel Utama Mitra,Brosur A5,14.8x21 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,2.000,70,210,150.000,420.000
+04-06-2026,02324,Sekolah Buana,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,7.500,40,40,100.000,300.000
+04-06-2026,02326,Apotek Mega Kreasi,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,750,220,1.100,250.000,825.000
+04-06-2026,02325,PT Handal Nirwana,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,100,60,180,75.000,75.000
+04-06-2026,02322,Hotel Utama Mitra,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,2.000,40,40,75.000,80.000
+05-06-2026,02328,Sekolah Sejahtera Persada,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+05-06-2026,02327,Sekolah Victoria,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,750,45,45,75.000,75.000
+05-06-2026,02328,Sekolah Sejahtera Persada,Booklet A5 48 hal,14.8x21 cm,48,Wrapping,Bungkus plastik per eksemplar,1,pcs,500,315,315,100.000,157.500
+05-06-2026,02327,Sekolah Victoria,Buku A5 128 hal,14.8x21 cm,128,Wrapping,Bungkus plastik per eksemplar,1,pcs,300,315,315,100.000,100.000
+06-06-2026,02329,Klinik Zamrud Lestari,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,750,220,1.100,250.000,825.000
+06-06-2026,02330,Yayasan Sukses Idaman,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,400,250,1.000,250.000,400.000
+06-06-2026,02329,Klinik Zamrud Lestari,Katalog A5 80 hal,14.8x21 cm,80,Potong,Trim 3 sisi (3 potongan),3,potongan,750,45,135,75.000,101.250
+08-06-2026,02331,Sekolah Nirwana,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.000,75,75,150.000,150.000
+08-06-2026,02333,PT Surya Djaya,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+08-06-2026,02334,Sekolah Sentosa Karya,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.000,50,50,100.000,150.000
+08-06-2026,02332,Resto Pratama Anggun,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+08-06-2026,02334,Sekolah Sentosa Karya,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,3.000,40,40,75.000,120.000
+08-06-2026,02331,Sekolah Nirwana,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+08-06-2026,02332,Resto Pratama Anggun,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,500,1.500,900,250.000,450.000
+08-06-2026,02333,PT Surya Djaya,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,50,135,405,150.000,150.000
+09-06-2026,02336,Sekolah Nirwana,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,2.000,40,120,75.000,240.000
+09-06-2026,02335,Katering Kreasi Samudra,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.000,250,250,100.000,500.000
+09-06-2026,02336,Sekolah Nirwana,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,2.000,1.200,720,250.000,1.440.000
+09-06-2026,02335,Katering Kreasi Samudra,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+10-06-2026,02339,Yayasan Nirwana Dharma,Katalog A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,1.000,1.320,924,250.000,924.000
+10-06-2026,02338,CV Berlian Kreasi,Brosur 42x31.5,42x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.500,250,250,100.000,625.000
+10-06-2026,02337,Yayasan Sakti Cendana,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,3.400,50,100,100.000,340.000
+10-06-2026,02338,CV Berlian Kreasi,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.500,70,70,150.000,175.000
+10-06-2026,02337,Yayasan Sakti Cendana,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.400,70,140,150.000,476.000
+11-06-2026,02341,Bimbel Kreasi Handal,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+11-06-2026,02340,Percetakan Mulia Maju,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+11-06-2026,02341,Bimbel Kreasi Handal,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,300,90,180,150.000,150.000
+11-06-2026,02340,Percetakan Mulia Maju,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,3.400,50,100,100.000,340.000
+12-06-2026,02343,UD Abadi Bumi,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+12-06-2026,02342,Percetakan Santoso Samudra,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+12-06-2026,02342,Percetakan Santoso Samudra,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,10.000,40,40,100.000,400.000
+13-06-2026,02344,CV Damai Abadi,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+13-06-2026,02344,CV Damai Abadi,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.000,50,50,100.000,100.000
+15-06-2026,02346,Sekolah Buana,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,300,250,1.500,250.000,450.000
+15-06-2026,02345,Apotek Teknik Fajar,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+15-06-2026,02346,Sekolah Buana,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,300,50,150,75.000,75.000
+15-06-2026,02345,Apotek Teknik Fajar,Buku A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,300,250,1.500,250.000,450.000
+16-06-2026,02347,PT Handal Nirwana,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,200,1.800,1.260,250.000,252.000
+16-06-2026,02348,Sekolah Rejeki Bumi,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,500,65,65,100.000,100.000
+16-06-2026,02347,PT Handal Nirwana,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,500,115,345,150.000,172.500
+16-06-2026,02348,Sekolah Rejeki Bumi,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,500,50,50,75.000,75.000
+17-06-2026,02349,CV Agung Tunas,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+18-06-2026,02352,Sekolah Victoria,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,150,135,405,150.000,150.000
+18-06-2026,02351,Klinik Zamrud Lestari,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,5.000,65,130,150.000,650.000
+18-06-2026,02350,Bengkel Cipta,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+18-06-2026,02353,Percetakan Mulia Maju,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+18-06-2026,02351,Klinik Zamrud Lestari,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,4.000,45,45,100.000,180.000
+18-06-2026,02353,Percetakan Mulia Maju,Booklet A5 32 hal,14.8x21 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.500,250,250,100.000,375.000
+18-06-2026,02352,Sekolah Victoria,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,50,300,1.200,250.000,250.000
+19-06-2026,02354,UD Cendana Teknik,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+19-06-2026,02355,PT Asri Sejati,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,200,135,405,150.000,150.000
+19-06-2026,02354,UD Cendana Teknik,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+22-06-2026,02358,Apotek Mandala,Katalog A5 80 hal,14.8x21 cm,80,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+22-06-2026,02357,Resto Sukses Bina,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+22-06-2026,02358,Apotek Mandala,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,1.000,220,1.100,250.000,1.100.000
+22-06-2026,02357,Resto Sukses Bina,Brosur A5,14.8x21 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,3.200,50,100,100.000,320.000
+22-06-2026,02356,PT Kencana Bintang,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.000,75,150,150.000,150.000
+22-06-2026,02356,PT Kencana Bintang,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.200,50,50,100.000,100.000
+23-06-2026,02359,Salon Cendana,Booklet A5 16 hal,14.8x21 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,300,50,150,75.000,75.000
+23-06-2026,02359,Salon Cendana,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,300,115,230,150.000,150.000
+24-06-2026,02360,Resto Yasa,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.200,70,140,150.000,168.000
+24-06-2026,02361,CV Mandiri Mitra,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+24-06-2026,02360,Resto Yasa,Brosur A4,21x29.7 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.200,250,250,100.000,300.000
+24-06-2026,02361,CV Mandiri Mitra,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,3.000,40,160,75.000,480.000
+25-06-2026,02362,Bengkel Raya,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,50,1.800,1.080,250.000,250.000
+25-06-2026,02363,Apotek Fajar,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,400,250,2.000,250.000,800.000
+25-06-2026,02364,Klinik Satria Santoso,Brosur A5,14.8x21 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,5.000,65,195,150.000,975.000
+25-06-2026,02365,Resto Gemilang Anugerah,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,1.200,40,120,75.000,144.000
+25-06-2026,02362,Bengkel Raya,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,50,60,180,75.000,75.000
+25-06-2026,02363,Apotek Fajar,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+25-06-2026,02366,Bengkel Cipta,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+26-06-2026,02368,Bengkel Raya,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+26-06-2026,02367,Percetakan Agung,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+27-06-2026,02370,Yayasan Bintang Sinar,Buku A5 96 hal,14.8x21 cm,96,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.500,250,250,100.000,375.000
+27-06-2026,02369,CV Berlian Kreasi,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,100,1.800,1.080,250.000,250.000
+27-06-2026,02370,Yayasan Bintang Sinar,Buku A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,1.500,200,1.200,250.000,1.800.000
+27-06-2026,02369,CV Berlian Kreasi,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+30-06-2026,02375,PT Surya Djaya,Brosur A4,21x29.7 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,7.500,40,80,100.000,600.000
+30-06-2026,02374,UD Mandiri Cahaya,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,250,50,150,75.000,75.000
+30-06-2026,02372,Percetakan Agung,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.500,250,250,100.000,375.000
+30-06-2026,02371,Bengkel Raya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.400,70,140,150.000,476.000
+30-06-2026,02372,Percetakan Agung,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+30-06-2026,02373,Sekolah Sentosa Bangsa,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.000,75,75,150.000,150.000
+30-06-2026,02374,UD Mandiri Cahaya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.500,70,70,150.000,175.000
+30-06-2026,02375,PT Surya Djaya,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,7.500,55,110,150.000,825.000
+01-07-2026,02376,Klinik Asri Buana,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,250,1.500,1.650,250.000,412.500
+01-07-2026,02373,Sekolah Sentosa Bangsa,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,100,1.800,1.980,250.000,250.000
+01-07-2026,02374,UD Mandiri Cahaya,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+01-07-2026,02373,Sekolah Sentosa Bangsa,Buku A5 192 hal,14.8x21 cm,192,Potong,Trim 3 sisi (3 potongan),3,potongan,100,60,180,75.000,75.000
+01-07-2026,02375,PT Surya Djaya,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,250,250,2.000,250.000,500.000
+02-07-2026,02379,Klinik Zamrud Persada,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,1.000,45,90,75.000,90.000
+02-07-2026,02377,Resto Berlian Tunas,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+02-07-2026,02379,Klinik Zamrud Persada,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+02-07-2026,02377,Resto Berlian Tunas,Brosur 42x31.5,42x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,3.200,250,250,100.000,800.000
+03-07-2026,02382,Sanken,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.200,50,50,100.000,100.000
+03-07-2026,02383,Yayasan Sakti Cendana,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+03-07-2026,02388,PT Surya Djaya,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+03-07-2026,02384,Sekolah Sentosa Bangsa,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+03-07-2026,02380,Klinik Sinar Mandala,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,5.000,35,105,75.000,525.000
+03-07-2026,02382,Sanken,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+03-07-2026,02381,Toko Lintas Damai,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,1.500,70,210,150.000,315.000
+03-07-2026,02386,Hotel Sinar Persada,Katalog A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,100,1.800,1.080,250.000,250.000
+03-07-2026,02387,Sekolah Kencana Merdeka,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+03-07-2026,02388,PT Surya Djaya,Buku A5 96 hal,14.8x21 cm,96,Wrapping,Bungkus plastik per eksemplar,1,pcs,150,375,375,100.000,100.000
+03-07-2026,02380,Klinik Sinar Mandala,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+03-07-2026,02385,Apotek Merdeka,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,5.000,65,130,150.000,650.000
+04-07-2026,02391,Apotek Sakti Pelita,Booklet A5 16 hal,14.8x21 cm,16,Wrapping,Bungkus plastik per eksemplar,1,pcs,150,375,375,100.000,100.000
+04-07-2026,02390,Bengkel Sakti Elok,Booklet A4 16 hal,21x29.7 cm,16,Wrapping,Bungkus plastik per eksemplar,1,pcs,300,315,315,100.000,100.000
+04-07-2026,02392,PT Makmur Global,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,500,1.500,900,250.000,450.000
+04-07-2026,02389,Klinik Nusa Bintang,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,150,135,405,150.000,150.000
+04-07-2026,02392,PT Makmur Global,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+04-07-2026,02391,Apotek Sakti Pelita,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+04-07-2026,02390,Bengkel Sakti Elok,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+06-07-2026,02393,Klinik Nusa Bintang,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.500,70,140,150.000,350.000
+06-07-2026,02394,UD Raya Berlian,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.200,50,50,100.000,160.000
+06-07-2026,02394,UD Raya Berlian,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+07-07-2026,02395,Toko Kencana Cendana,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.500,90,180,150.000,270.000
+07-07-2026,02397,Katering Pratama,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,250,50,150,75.000,75.000
+07-07-2026,02396,Apotek Teknik Fajar,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.500,250,250,100.000,625.000
+07-07-2026,02397,Katering Pratama,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,7.500,55,55,150.000,412.500
+07-07-2026,02396,Apotek Teknik Fajar,Katalog A5 80 hal,14.8x21 cm,80,Lem,"Perfect binding, punggung 0.5 cm","0,5",cm tebal punggung,500,1.500,750,250.000,375.000
+08-07-2026,02399,Toko Damai,Brosur 42x31.5,42x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,3.400,250,250,100.000,850.000
+08-07-2026,02398,Bengkel Cipta,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.500,70,140,150.000,210.000
+08-07-2026,02399,Toko Damai,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,3.400,50,100,100.000,340.000
+08-07-2026,02398,Bengkel Cipta,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+09-07-2026,02400,Toko Fajar Raya,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+09-07-2026,02402,Yayasan Sukses Raya,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,750,1.320,924,250.000,693.000
+09-07-2026,02400,Toko Fajar Raya,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,4.000,45,45,100.000,180.000
+09-07-2026,02401,Apotek Fajar,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,400,1.500,1.650,250.000,660.000
+09-07-2026,02401,Apotek Fajar,Katalog A5 80 hal,14.8x21 cm,80,Wrapping,Bungkus plastik per eksemplar,1,pcs,250,315,315,100.000,100.000
+10-07-2026,02404,Toko Mandala Sukses,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+10-07-2026,02404,Toko Mandala Sukses,Katalog A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,200,1.800,1.080,250.000,250.000
+13-07-2026,02406,Sekolah Unggul,Booklet A4 32 hal,21x29.7 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,250,315,315,100.000,100.000
+13-07-2026,02408,Resto Berlian Tunas,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,1.500,200,1.600,250.000,2.400.000
+13-07-2026,02407,Toko Kencana Cendana,Booklet A5 16 hal,14.8x21 cm,16,Wrapping,Bungkus plastik per eksemplar,1,pcs,250,315,315,100.000,100.000
+13-07-2026,02405,Hotel Utama Mitra,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.400,50,50,100.000,170.000
+13-07-2026,02408,Resto Berlian Tunas,Katalog A5 128 hal,14.8x21 cm,128,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.500,250,250,100.000,375.000
+13-07-2026,02407,Toko Kencana Cendana,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+13-07-2026,02406,Sekolah Unggul,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+14-07-2026,02413,Percetakan Sentosa Tirta,Buku A5 160 hal,14.8x21 cm,160,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+14-07-2026,02410,Percetakan Gunung Raya,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,1.200,40,120,75.000,144.000
+14-07-2026,02412,UD Rejeki Berkah,Katalog A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,400,1.500,900,250.000,360.000
+14-07-2026,02411,Apotek Mandala,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,7.500,55,110,150.000,825.000
+14-07-2026,02409,Apotek Wijaya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+14-07-2026,02410,Percetakan Gunung Raya,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.500,90,180,150.000,270.000
+14-07-2026,02413,Percetakan Sentosa Tirta,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+14-07-2026,02411,Apotek Mandala,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.500,70,140,150.000,350.000
+14-07-2026,02409,Apotek Wijaya,Buku A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,150,300,1.800,250.000,270.000
+15-07-2026,02416,Klinik Kreasi Pratama,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.500,90,180,150.000,270.000
+15-07-2026,02414,Kampus Teknik Sukses,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+15-07-2026,02417,Bimbel Pelita,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+15-07-2026,02415,PT Surya Djaya,Buku A5 96 hal,14.8x21 cm,96,Wrapping,Bungkus plastik per eksemplar,1,pcs,50,375,375,100.000,100.000
+15-07-2026,02417,Bimbel Pelita,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,4.000,45,90,100.000,360.000
+15-07-2026,02418,UD Cendana Teknik,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+15-07-2026,02415,PT Surya Djaya,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,50,1.800,1.080,250.000,250.000
+15-07-2026,02414,Kampus Teknik Sukses,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,1.200,40,120,75.000,144.000
+15-07-2026,02419,Hotel Wijaya Makmur,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.000,70,140,150.000,280.000
+15-07-2026,02419,Hotel Wijaya Makmur,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,2.000,50,100,100.000,200.000
+16-07-2026,02421,Apotek Fajar,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,10.000,40,40,100.000,400.000
+16-07-2026,02420,Hotel Mandiri Cipta,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.200,50,50,100.000,160.000
+16-07-2026,02421,Apotek Fajar,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+16-07-2026,02420,Hotel Mandiri Cipta,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+17-07-2026,02422,Resto Rejeki,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+17-07-2026,02422,Resto Rejeki,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.000,50,50,100.000,100.000
+18-07-2026,02423,Salon Samudra,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,100,60,180,75.000,75.000
+18-07-2026,02425,Toko Damai,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+18-07-2026,02423,Salon Samudra,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,100,300,3.000,250.000,300.000
+18-07-2026,02425,Toko Damai,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+18-07-2026,02424,Katering Elok Anggun,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,3.200,40,160,75.000,512.000
+18-07-2026,02424,Katering Elok Anggun,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+20-07-2026,02426,Toko Fajar Raya,Brosur A4,21x29.7 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,3.400,250,250,100.000,850.000
+20-07-2026,02426,Toko Fajar Raya,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,400,250,1.250,250.000,500.000
+21-07-2026,02428,PT Handal Nirwana,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+21-07-2026,02427,Klinik Kreasi Pratama,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+21-07-2026,02428,PT Handal Nirwana,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,750,75,150,150.000,150.000
+21-07-2026,02427,Klinik Kreasi Pratama,Brosur A4,21x29.7 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,5.000,225,225,100.000,1.125.000
+22-07-2026,02430,PT Surya Djaya,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+22-07-2026,02430,PT Surya Djaya,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+23-07-2026,02431,Salon Cendana,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.200,50,50,100.000,160.000
+23-07-2026,02433,Katering Dharma Nirwana,Booklet A4 32 hal,21x29.7 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,100,375,375,100.000,100.000
+23-07-2026,02431,Salon Cendana,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,3.200,40,40,75.000,128.000
+23-07-2026,02432,Hotel Sinar Persada,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,150,300,1.800,250.000,270.000
+23-07-2026,02433,Katering Dharma Nirwana,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+23-07-2026,02432,Hotel Sinar Persada,Brosur A4,21x29.7 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,1.500,70,210,150.000,315.000
+24-07-2026,02434,Yayasan Merdeka Maju,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.000,70,140,150.000,420.000
+25-07-2026,02435,Salon Indah,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+27-07-2026,02436,Bengkel Zamrud Pratama,Katalog A5 96 hal,14.8x21 cm,96,Wrapping,Bungkus plastik per eksemplar,1,pcs,400,315,315,100.000,126.000
+27-07-2026,02439,Hotel Mandiri Cahaya,Booklet A5 32 hal,14.8x21 cm,32,Potong,Trim 3 sisi (3 potongan),3,potongan,2.000,40,120,75.000,240.000
+27-07-2026,02438,Bengkel Cipta,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,10.000,40,40,100.000,400.000
+27-07-2026,02439,Hotel Mandiri Cahaya,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+27-07-2026,02437,Resto Bumi,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+27-07-2026,02440,Sekolah Bumi Buana,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+27-07-2026,02436,Bengkel Zamrud Pratama,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,400,250,1.500,250.000,600.000
+27-07-2026,02438,Bengkel Cipta,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+28-07-2026,02444,Bengkel Zamrud Pratama,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,150,1.800,1.620,250.000,250.000
+28-07-2026,02443,Percetakan Sentosa Tirta,Katalog A5 96 hal,14.8x21 cm,96,Wrapping,Bungkus plastik per eksemplar,1,pcs,750,275,275,100.000,206.250
+28-07-2026,02442,Salon Cipta Sukses,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.200,50,50,100.000,160.000
+28-07-2026,02443,Percetakan Sentosa Tirta,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,750,220,1.320,250.000,990.000
+28-07-2026,02444,Bengkel Zamrud Pratama,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+28-07-2026,02441,Yayasan Cahaya Kartika,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,10.000,55,110,150.000,1.100.000
+29-07-2026,02446,Bengkel Raya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+29-07-2026,02445,Toko Unggul Merdeka,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,200,300,2.400,250.000,480.000
+30-07-2026,02448,PT Makmur Global,Buku A5 192 hal,14.8x21 cm,192,Potong,Trim 3 sisi (3 potongan),3,potongan,750,45,135,75.000,101.250
+30-07-2026,02447,CV Agung Tunas,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,2.000,1.200,720,250.000,1.440.000
+30-07-2026,02449,Sekolah Victoria,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+30-07-2026,02451,PT Rejeki Cipta,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.000,75,150,150.000,150.000
+30-07-2026,02452,Yayasan Kreasi Kencana,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,500,50,150,75.000,75.000
+30-07-2026,02450,Toko Cendana Mulia,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.000,50,50,100.000,150.000
+30-07-2026,02448,PT Makmur Global,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,750,1.320,1.452,250.000,1.089.000
+30-07-2026,02447,CV Agung Tunas,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+30-07-2026,02451,PT Rejeki Cipta,Brosur 42x31.5,42x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+30-07-2026,02452,Yayasan Kreasi Kencana,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,500,1.500,900,250.000,450.000
+30-07-2026,02450,Toko Cendana Mulia,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+30-07-2026,02449,Sekolah Victoria,Brosur 42x31.5,42x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.200,250,250,100.000,300.000
+31-07-2026,02453,Toko Fajar Raya,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,500,65,65,100.000,100.000
+31-07-2026,02454,Hotel Utama Mitra,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,100,135,405,150.000,150.000
+31-07-2026,02453,Toko Fajar Raya,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,200,300,1.800,250.000,360.000
+01-08-2026,02455,Klinik Utama Lautan,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.500,70,70,150.000,175.000
+03-08-2026,02456,Koperasi Persada Karya,Buku A5 192 hal,14.8x21 cm,192,Potong,Trim 3 sisi (3 potongan),3,potongan,500,50,150,75.000,75.000
+03-08-2026,02457,Hotel Makmur Global,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,10.000,55,110,150.000,1.100.000
+03-08-2026,02456,Koperasi Persada Karya,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+03-08-2026,02457,Hotel Makmur Global,Brosur A4,21x29.7 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,10.000,40,80,100.000,800.000
+04-08-2026,02458,Toko Cendana Mulia,Brosur A5,14.8x21 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,300,90,270,150.000,150.000
+04-08-2026,02460,Percetakan Santoso Samudra,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+04-08-2026,02458,Toko Cendana Mulia,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+04-08-2026,02460,Percetakan Santoso Samudra,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,100,135,405,150.000,150.000
+04-08-2026,02459,Apotek Mandala,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+05-08-2026,02463,Salon Cendana,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.000,100,200,150.000,200.000
+05-08-2026,02461,PT Handal Nirwana,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+05-08-2026,02463,Salon Cendana,Booklet A5 16 hal,14.8x21 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+06-08-2026,02464,Apotek Mandala,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,200,300,1.500,250.000,300.000
+06-08-2026,02464,Apotek Mandala,Katalog A5 80 hal,14.8x21 cm,80,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+07-08-2026,02468,Pelanggan nota asli,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan) - 'KUL lipat' pada nota,1,lipatan,3.200,70,70,150.000,224.000
+07-08-2026,02465,Salon Idaman,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,3.000,40,40,75.000,120.000
+07-08-2026,02467,Apotek Mandala,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,50,300,3.000,250.000,250.000
+07-08-2026,02465,Salon Idaman,Booklet A5 16 hal,14.8x21 cm,16,Wrapping,Bungkus plastik per eksemplar,1,pcs,200,375,375,100.000,100.000
+07-08-2026,02467,Apotek Mandala,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,100,1.800,1.980,250.000,250.000
+10-08-2026,02470,Bengkel Raya,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,7.500,55,55,150.000,412.500
+10-08-2026,02469,Resto Jaya Mitra,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis,1,garis creasing,1.200,50,50,100.000,100.000
+11-08-2026,02472,PT Handal Nirwana,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+11-08-2026,02471,Bimbel Zamrud Optima,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+11-08-2026,02472,PT Handal Nirwana,Booklet A5 24 hal,14.8x21 cm,24,Potong,Trim 3 sisi (3 potongan),3,potongan,500,50,150,75.000,75.000
+12-08-2026,02477,Koperasi Sinar Rejeki,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,250,250,2.000,250.000,500.000
+12-08-2026,02476,Yayasan Sakti Cendana,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+12-08-2026,02473,Salon Idaman,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,300,115,230,150.000,150.000
+12-08-2026,02474,Hotel Mandiri Cipta,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+12-08-2026,02475,Salon Mega,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+12-08-2026,02474,Hotel Mandiri Cipta,Brosur A5,14.8x21 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,3.200,50,100,100.000,320.000
+13-08-2026,02479,Yayasan Mandala Kreasi,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.500,70,140,150.000,350.000
+13-08-2026,02479,Yayasan Mandala Kreasi,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,3.400,40,160,75.000,544.000
+14-08-2026,02482,UD Cendana Teknik,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+14-08-2026,02480,Klinik Utama Lautan,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,200,1.800,1.080,250.000,250.000
+14-08-2026,02481,Bengkel Cipta,Buku A5 128 hal,14.8x21 cm,128,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.000,250,250,100.000,500.000
+14-08-2026,02482,UD Cendana Teknik,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,5.000,45,45,100.000,225.000
+14-08-2026,02480,Klinik Utama Lautan,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+14-08-2026,02481,Bengkel Cipta,Buku A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,2.000,200,1.600,250.000,3.200.000
+15-08-2026,02483,Sanken,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.500,250,250,100.000,625.000
+15-08-2026,02483,Sanken,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.500,70,140,150.000,350.000
+17-08-2026,02484,Percetakan Mulia Maju,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.000,70,140,150.000,280.000
+17-08-2026,02488,Apotek Mandala,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.000,75,75,150.000,150.000
+17-08-2026,02487,Klinik Nusa Bintang,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+17-08-2026,02484,Percetakan Mulia Maju,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,200,135,270,150.000,150.000
+17-08-2026,02485,Sekolah Victoria,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,200,135,405,150.000,150.000
+17-08-2026,02486,Sekolah Rejeki Bumi,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,250,250,2.000,250.000,500.000
+17-08-2026,02487,Klinik Nusa Bintang,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,7.500,55,110,150.000,825.000
+17-08-2026,02488,Apotek Mandala,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+19-08-2026,02490,CV Rejeki Global,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.000,100,200,150.000,200.000
+19-08-2026,02489,Hotel Makmur Sentosa,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+19-08-2026,02489,Hotel Makmur Sentosa,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.000,75,150,150.000,150.000
+20-08-2026,02491,PT Handal Nirwana,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,2.000,50,100,100.000,200.000
+20-08-2026,02492,Koperasi Zamrud Berlian,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,500,250,1.500,250.000,750.000
+20-08-2026,02491,PT Handal Nirwana,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.000,70,140,150.000,280.000
+21-08-2026,02493,Bengkel Fajar,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.500,50,50,100.000,125.000
+21-08-2026,02493,Bengkel Fajar,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.500,70,70,150.000,175.000
+22-08-2026,02494,UD Berlian Rejeki,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,250,115,345,150.000,150.000
+22-08-2026,02494,UD Berlian Rejeki,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+24-08-2026,02495,Sekolah Buana,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+24-08-2026,02495,Sekolah Buana,Booklet A5 32 hal,14.8x21 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,150,375,375,100.000,100.000
+25-08-2026,02496,Koperasi Idaman Delta,Katalog A5 64 hal,14.8x21 cm,64,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+25-08-2026,02497,Sanken,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,250,50,150,75.000,75.000
+25-08-2026,02498,Resto Sukses Bina,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,300,50,150,75.000,75.000
+25-08-2026,02497,Sanken,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,250,1.500,1.050,250.000,262.500
+25-08-2026,02496,Koperasi Idaman Delta,Buku A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,1.000,220,1.320,250.000,1.320.000
+25-08-2026,02498,Resto Sukses Bina,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.000,70,140,150.000,280.000
+26-08-2026,02500,CV Fajar Zamrud,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis,1,garis creasing,2.000,50,50,100.000,100.000
+26-08-2026,02499,Yayasan Sukses Raya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+26-08-2026,02501,Klinik Nusa Bintang,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,2.500,50,50,100.000,125.000
+27-08-2026,02502,Apotek Cahaya,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,3.400,40,160,75.000,544.000
+27-08-2026,02503,CV Agung Tunas,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+27-08-2026,02502,Apotek Cahaya,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,3.400,250,250,100.000,850.000
+28-08-2026,02505,Toko Raya,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,250,250,2.500,250.000,625.000
+28-08-2026,02509,Klinik Maju Persada,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,200,135,270,150.000,150.000
+28-08-2026,02508,Salon Mega,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+28-08-2026,02510,Resto Bumi,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+28-08-2026,02504,Bimbel Kreasi Handal,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,3.400,40,80,75.000,272.000
+28-08-2026,02507,Klinik Zamrud Lestari,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,500,90,180,150.000,150.000
+28-08-2026,02505,Toko Raya,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,250,50,150,75.000,75.000
+28-08-2026,02504,Bimbel Kreasi Handal,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+28-08-2026,02506,Hotel Cendana Nirwana,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+28-08-2026,02509,Klinik Maju Persada,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+28-08-2026,02510,Resto Bumi,Katalog A5 80 hal,14.8x21 cm,80,Potong,Trim 3 sisi (3 potongan),3,potongan,2.000,40,120,75.000,240.000
+29-08-2026,02511,Klinik Bumi Sentosa,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.000,70,140,150.000,420.000
+29-08-2026,02511,Klinik Bumi Sentosa,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,3.000,50,100,100.000,300.000
+31-08-2026,02513,PT Kencana Bintang,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+31-08-2026,02512,Sekolah Victoria,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,4.000,45,45,100.000,180.000
+31-08-2026,02513,PT Kencana Bintang,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,5.000,35,70,75.000,350.000
+31-08-2026,02512,Sekolah Victoria,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+01-09-2026,02516,Apotek Fajar,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+01-09-2026,02514,Koperasi Abadi Indah,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+01-09-2026,02517,Sekolah Bumi Buana,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,300,65,130,100.000,100.000
+01-09-2026,02514,Koperasi Abadi Indah,Brosur A5,14.8x21 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,4.000,45,90,100.000,360.000
+01-09-2026,02515,CV Fajar Zamrud,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,1.200,50,50,100.000,100.000
+01-09-2026,02517,Sekolah Bumi Buana,Brosur A3,29.7x42 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,300,315,315,100.000,100.000
+02-09-2026,02518,Toko Sejati Mitra,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,2.000,70,210,150.000,420.000
+02-09-2026,02519,Toko Lintas Damai,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+02-09-2026,02518,Toko Sejati Mitra,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.000,50,50,100.000,100.000
+02-09-2026,02519,Toko Lintas Damai,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,1.000,100,300,150.000,300.000
+03-09-2026,02524,Sekolah Sejahtera Persada,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,100,60,180,75.000,75.000
+03-09-2026,02523,Koperasi Global Bersama,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+03-09-2026,02521,Percetakan Agung,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,10.000,30,30,75.000,300.000
+03-09-2026,02523,Koperasi Global Bersama,Buku A5 96 hal,14.8x21 cm,96,Wrapping,Bungkus plastik per eksemplar,1,pcs,200,375,375,100.000,100.000
+03-09-2026,02522,Bengkel Cipta,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.500,90,180,150.000,270.000
+03-09-2026,02520,PT Rejeki Cipta,Katalog A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,400,1.500,900,250.000,360.000
+03-09-2026,02524,Sekolah Sejahtera Persada,Brosur A5,14.8x21 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,300,90,270,150.000,150.000
+03-09-2026,02525,Koperasi Indah Santoso,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+03-09-2026,02521,Percetakan Agung,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,10.000,55,110,150.000,1.100.000
+04-09-2026,02528,Klinik Zamrud Persada,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+04-09-2026,02526,Apotek Mandala,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,400,115,345,150.000,150.000
+04-09-2026,02528,Klinik Zamrud Persada,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.200,50,50,100.000,100.000
+04-09-2026,02527,Salon Cipta Sukses,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,1.000,100,300,150.000,300.000
+04-09-2026,02526,Apotek Mandala,Booklet A4 32 hal,21x29.7 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,400,315,315,100.000,126.000
+05-09-2026,02530,Hotel Bersama Cahaya,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+05-09-2026,02529,Yayasan Bintang Sinar,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,1.200,50,100,100.000,120.000
+05-09-2026,02530,Hotel Bersama Cahaya,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,500,50,50,75.000,75.000
+05-09-2026,02529,Yayasan Bintang Sinar,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,1.500,70,210,150.000,315.000
+07-09-2026,02531,Resto Bumi,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.000,50,50,100.000,100.000
+07-09-2026,02533,CV Berlian Kreasi,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+07-09-2026,02532,Yayasan Sukses Raya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+07-09-2026,02531,Resto Bumi,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.000,75,75,150.000,150.000
+08-09-2026,02534,PT Surya Djaya,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,500,50,150,75.000,75.000
+08-09-2026,02535,Hotel Sinar Persada,Buku A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,200,300,1.800,250.000,360.000
+08-09-2026,02534,PT Surya Djaya,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,50,60,180,75.000,75.000
+08-09-2026,02535,Hotel Sinar Persada,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+09-09-2026,02536,Bimbel Pelita,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+09-09-2026,02538,Klinik Optima Bina,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+09-09-2026,02536,Bimbel Pelita,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,4.000,45,45,100.000,180.000
+09-09-2026,02537,UD Maju Sinar,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+10-09-2026,02542,Klinik Bina Citra,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+10-09-2026,02539,CV Elok Pelita,Brosur A4,21x29.7 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,2.000,50,150,100.000,300.000
+10-09-2026,02540,Toko Yasa Mega,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,2.000,40,120,75.000,240.000
+10-09-2026,02542,Klinik Bina Citra,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.000,75,75,150.000,150.000
+10-09-2026,02540,Toko Yasa Mega,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,2.000,1.200,1.080,250.000,2.160.000
+10-09-2026,02541,Toko Anugerah Global,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+10-09-2026,02539,CV Elok Pelita,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+10-09-2026,02541,Toko Anugerah Global,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.200,50,50,100.000,100.000
+11-09-2026,02544,Apotek Mandala,Booklet A4 32 hal,21x29.7 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,750,275,275,100.000,206.250
+11-09-2026,02550,Katering Pratama,Buku A5 192 hal,14.8x21 cm,192,Jahit Benang,Jahit benang 12 katern,12,katern,2.000,200,2.400,250.000,4.800.000
+11-09-2026,02547,Klinik Zamrud Lestari,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+11-09-2026,02544,Apotek Mandala,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,750,100,300,150.000,225.000
+11-09-2026,02547,Klinik Zamrud Lestari,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+11-09-2026,02545,UD Makmur Elok,Katalog A5 64 hal,14.8x21 cm,64,Lem,"Perfect binding, punggung 0.4 cm","0,4",cm tebal punggung,100,1.800,720,250.000,250.000
+11-09-2026,02549,Klinik Zamrud Persada,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,1.500,40,80,75.000,120.000
+11-09-2026,02546,Apotek Mandala,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+11-09-2026,02543,Hotel Sinar Persada,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+11-09-2026,02546,Apotek Mandala,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,3.200,40,80,75.000,256.000
+11-09-2026,02549,Klinik Zamrud Persada,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.200,50,50,100.000,100.000
+12-09-2026,02554,PT Surya Djaya,Booklet A5 48 hal,14.8x21 cm,48,Potong,Trim 3 sisi (3 potongan),3,potongan,100,60,180,75.000,75.000
+12-09-2026,02552,Katering Pratama,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,300,90,180,150.000,150.000
+12-09-2026,02553,Klinik Bumi Sentosa,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,1.200,40,120,75.000,144.000
+12-09-2026,02554,PT Surya Djaya,Booklet A5 48 hal,14.8x21 cm,48,Wrapping,Bungkus plastik per eksemplar,1,pcs,100,375,375,100.000,100.000
+12-09-2026,02551,Apotek Handal Garuda,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+12-09-2026,02552,Katering Pratama,Brosur A3,29.7x42 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,5.000,65,195,150.000,975.000
+12-09-2026,02553,Klinik Bumi Sentosa,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+14-09-2026,02556,Percetakan Gunung Raya,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+14-09-2026,02557,Sanken,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,5.000,35,35,75.000,175.000
+14-09-2026,02556,Percetakan Gunung Raya,Buku A5 128 hal,14.8x21 cm,128,Wrapping,Bungkus plastik per eksemplar,1,pcs,150,375,375,100.000,100.000
+14-09-2026,02555,UD Berlian Rejeki,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.000,75,150,150.000,150.000
+14-09-2026,02555,UD Berlian Rejeki,Brosur 42x31.5,42x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+14-09-2026,02557,Sanken,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,5.000,65,130,150.000,650.000
+15-09-2026,02558,Bimbel Pelita,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,4.000,35,35,75.000,140.000
+15-09-2026,02559,Yayasan Cahaya Kartika,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+15-09-2026,02560,Hotel Makmur Sentosa,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+15-09-2026,02559,Yayasan Cahaya Kartika,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,4.000,45,45,100.000,180.000
+15-09-2026,02558,Bimbel Pelita,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+15-09-2026,02560,Hotel Makmur Sentosa,Brosur A3,29.7x42 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,10.000,200,200,100.000,2.000.000
+16-09-2026,02563,Klinik Zamrud Persada,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+16-09-2026,02562,CV Elok Pelita,Katalog A5 80 hal,14.8x21 cm,80,Lem,"Perfect binding, punggung 0.5 cm","0,5",cm tebal punggung,500,1.500,750,250.000,375.000
+16-09-2026,02563,Klinik Zamrud Persada,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.200,50,50,100.000,160.000
+17-09-2026,02566,Koperasi Sinar Rejeki,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,150,1.800,1.080,250.000,250.000
+17-09-2026,02564,Bimbel Garuda,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+17-09-2026,02565,Hotel Mandiri Cipta,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+17-09-2026,02564,Bimbel Garuda,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,5.000,35,70,75.000,350.000
+17-09-2026,02566,Koperasi Sinar Rejeki,Buku A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,750,220,1.320,250.000,990.000
+18-09-2026,02569,Bimbel Kreasi Handal,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,2.000,40,80,75.000,160.000
+18-09-2026,02568,Klinik Optima Bina,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+18-09-2026,02567,Klinik Zamrud Lestari,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+18-09-2026,02570,Sekolah Victoria,Buku A5 192 hal,14.8x21 cm,192,Potong,Trim 3 sisi (3 potongan),3,potongan,50,60,180,75.000,75.000
+18-09-2026,02569,Bimbel Kreasi Handal,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+18-09-2026,02570,Sekolah Victoria,Buku A5 192 hal,14.8x21 cm,192,Jahit Benang,Jahit benang 12 katern,12,katern,50,300,3.600,250.000,250.000
+18-09-2026,02568,Klinik Optima Bina,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+19-09-2026,02571,Percetakan Teknik Kencana,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+19-09-2026,02572,Sekolah Victoria,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,200,300,1.200,250.000,250.000
+19-09-2026,02571,Percetakan Teknik Kencana,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+21-09-2026,02573,Salon Indah,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.500,50,50,100.000,100.000
+21-09-2026,02573,Salon Indah,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.500,90,180,150.000,270.000
+22-09-2026,02576,Klinik Bina Citra,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,300,90,180,150.000,150.000
+22-09-2026,02575,Apotek Teknik Fajar,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,400,50,150,75.000,75.000
+22-09-2026,02579,CV Rejeki Global,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,5.000,45,45,100.000,225.000
+22-09-2026,02576,Klinik Bina Citra,Brosur A5,14.8x21 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,300,65,130,100.000,100.000
+22-09-2026,02577,Resto Berlian Tunas,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+22-09-2026,02574,Percetakan Harapan Yasa,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,10.000,55,55,150.000,550.000
+22-09-2026,02579,CV Rejeki Global,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+22-09-2026,02575,Apotek Teknik Fajar,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,400,1.500,1.050,250.000,420.000
+22-09-2026,02578,Yayasan Sukses Raya,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,750,220,1.760,250.000,1.320.000
+22-09-2026,02577,Resto Berlian Tunas,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.000,100,200,150.000,200.000
+23-09-2026,02580,Apotek Wijaya Cendana,Booklet A5 32 hal,14.8x21 cm,32,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+23-09-2026,02580,Apotek Wijaya Cendana,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.000,100,200,150.000,200.000
+24-09-2026,02581,Bengkel Cahaya Cipta,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,2.500,40,80,75.000,200.000
+24-09-2026,02582,Apotek Mandala,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,2.000,200,1.200,250.000,2.400.000
+24-09-2026,02581,Bengkel Cahaya Cipta,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,1.500,200,1.600,250.000,2.400.000
+24-09-2026,02582,Apotek Mandala,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,2.000,40,120,75.000,240.000
+25-09-2026,02584,Percetakan Agung,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+25-09-2026,02583,Katering Kreasi Handal,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.500,50,50,100.000,125.000
+25-09-2026,02583,Katering Kreasi Handal,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,2.500,40,120,75.000,300.000
+26-09-2026,02585,CV Agung Tunas,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+28-09-2026,02587,Sanken,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,300,250,2.000,250.000,600.000
+28-09-2026,02588,Sekolah Mitra Makmur,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.000,100,200,150.000,200.000
+28-09-2026,02586,CV Rejeki Global,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,4.000,35,70,75.000,280.000
+28-09-2026,02588,Sekolah Mitra Makmur,Booklet A4 32 hal,21x29.7 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+28-09-2026,02586,CV Rejeki Global,Brosur A5,14.8x21 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,7.500,55,165,150.000,1.237.500
+29-09-2026,02590,Toko Kencana Cendana,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,3.200,40,80,75.000,256.000
+29-09-2026,02595,Apotek Mandala,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+29-09-2026,02589,Sanken,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+29-09-2026,02593,Toko Damai,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+29-09-2026,02591,Hotel Mandiri Cipta,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+29-09-2026,02593,Toko Damai,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+29-09-2026,02592,Bimbel Pelita,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+29-09-2026,02591,Hotel Mandiri Cipta,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,3.000,40,120,75.000,360.000
+29-09-2026,02589,Sanken,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,300,65,65,100.000,100.000
+29-09-2026,02592,Bimbel Pelita,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.000,75,75,150.000,150.000
+29-09-2026,02590,Toko Kencana Cendana,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+30-09-2026,02597,UD Rejeki Berkah,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,500,115,345,150.000,172.500
+30-09-2026,02599,PT Surya Djaya,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,300,65,65,100.000,100.000
+30-09-2026,02596,Koperasi Sinar Rejeki,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.000,55,55,100.000,100.000
+30-09-2026,02597,UD Rejeki Berkah,Booklet A5 32 hal,14.8x21 cm,32,Jahit Benang,Jahit benang 2 katern,2,katern,2.000,200,400,250.000,800.000
+30-09-2026,02596,Koperasi Sinar Rejeki,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.000,75,75,150.000,150.000
+30-09-2026,02599,PT Surya Djaya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,7.500,55,55,150.000,412.500
+30-09-2026,02598,Bimbel Zamrud Optima,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,750,55,110,100.000,100.000
+30-09-2026,02598,Bimbel Zamrud Optima,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,750,45,45,75.000,75.000
+01-10-2026,02601,Toko Kencana Cendana,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+01-10-2026,02600,PT Surya Djaya,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.200,70,140,150.000,448.000
+01-10-2026,02601,Toko Kencana Cendana,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,4.000,35,105,75.000,420.000
+02-10-2026,02603,Resto Rejeki,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,4.000,35,35,75.000,140.000
+02-10-2026,02602,Koperasi Indah Santoso,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.000,70,140,150.000,420.000
+02-10-2026,02604,Sekolah Victoria,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.000,70,140,150.000,280.000
+02-10-2026,02603,Resto Rejeki,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+02-10-2026,02602,Koperasi Indah Santoso,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+02-10-2026,02604,Sekolah Victoria,Brosur A3,29.7x42 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.000,250,250,100.000,500.000
+03-10-2026,02605,Toko Raya,Buku A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,750,220,1.760,250.000,1.320.000
+03-10-2026,02605,Toko Raya,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,750,45,135,75.000,101.250
+05-10-2026,02608,Sekolah Victoria,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+05-10-2026,02607,Klinik Optima Bina,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,1.200,40,40,75.000,75.000
+05-10-2026,02608,Sekolah Victoria,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.200,50,50,100.000,100.000
+05-10-2026,02606,CV Agung Tunas,Booklet A5 24 hal,14.8x21 cm,24,Wrapping,Bungkus plastik per eksemplar,1,pcs,2.000,250,250,100.000,500.000
+05-10-2026,02607,Klinik Optima Bina,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,1.200,70,210,150.000,252.000
+05-10-2026,02606,CV Agung Tunas,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+06-10-2026,02610,Apotek Sakti Pelita,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,10.000,40,40,100.000,400.000
+06-10-2026,02609,Apotek Mandala,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.400,50,50,100.000,170.000
+06-10-2026,02610,Apotek Sakti Pelita,Booklet A4 32 hal,21x29.7 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,200,135,270,150.000,150.000
+06-10-2026,02609,Apotek Mandala,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+08-10-2026,02613,Salon Samudra,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis,1,garis creasing,3.000,50,50,100.000,150.000
+08-10-2026,02611,Klinik Zamrud Lestari,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+08-10-2026,02612,PT Surya Djaya,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+08-10-2026,02613,Salon Samudra,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,3.000,40,40,75.000,120.000
+08-10-2026,02612,PT Surya Djaya,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,1.200,40,80,75.000,96.000
+08-10-2026,02611,Klinik Zamrud Lestari,Booklet A5 16 hal,14.8x21 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+09-10-2026,02614,UD Cendana Teknik,Booklet A5 16 hal,14.8x21 cm,16,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+09-10-2026,02615,Yayasan Cahaya Kartika,Brosur A5,14.8x21 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,7.500,40,80,100.000,600.000
+09-10-2026,02614,UD Cendana Teknik,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,1.200,40,80,75.000,96.000
+09-10-2026,02615,Yayasan Cahaya Kartika,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,7.500,55,110,150.000,825.000
+10-10-2026,02616,Sanken,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+10-10-2026,02618,Percetakan Teknik Kencana,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,2.000,90,270,150.000,540.000
+10-10-2026,02617,Resto Yasa,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,250,1.500,1.350,250.000,337.500
+10-10-2026,02619,Bengkel Cipta,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+10-10-2026,02617,Resto Yasa,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,250,50,150,75.000,75.000
+12-10-2026,02620,Percetakan Teknik Kencana,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+12-10-2026,02622,Apotek Cendana Damai,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.400,50,50,100.000,170.000
+12-10-2026,02621,Sekolah Victoria,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,1.500,40,40,75.000,75.000
+12-10-2026,02620,Percetakan Teknik Kencana,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+12-10-2026,02622,Apotek Cendana Damai,Katalog A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,50,60,180,75.000,75.000
+12-10-2026,02621,Sekolah Victoria,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.500,70,140,150.000,210.000
+13-10-2026,02623,Kampus Gunung,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,400,1.500,1.350,250.000,540.000
+13-10-2026,02625,Hotel Sinar Persada,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,200,135,270,150.000,150.000
+13-10-2026,02626,Bimbel Garuda,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+13-10-2026,02628,Percetakan Tunas Sukses,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,2.000,70,210,150.000,420.000
+13-10-2026,02627,CV Satria Nirwana,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,300,65,130,100.000,100.000
+13-10-2026,02626,Bimbel Garuda,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 1 garis,1,garis creasing,4.000,45,45,100.000,180.000
+13-10-2026,02624,Resto Sejahtera Harapan,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+13-10-2026,02628,Percetakan Tunas Sukses,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,2.000,50,150,100.000,300.000
+13-10-2026,02623,Kampus Gunung,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,400,250,2.500,250.000,1.000.000
+13-10-2026,02625,Hotel Sinar Persada,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,750,100,200,150.000,150.000
+13-10-2026,02627,CV Satria Nirwana,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,300,50,50,75.000,75.000
+13-10-2026,02624,Resto Sejahtera Harapan,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,3.400,40,160,75.000,544.000
+14-10-2026,02630,Apotek Teknik Fajar,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+14-10-2026,02629,Sanken,Buku A5 192 hal,14.8x21 cm,192,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+14-10-2026,02629,Sanken,Buku A5 192 hal,14.8x21 cm,192,Jahit Benang,Jahit benang 12 katern,12,katern,1.500,200,2.400,250.000,3.600.000
+15-10-2026,02631,Toko Yasa Mega,Katalog A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,300,1.500,1.050,250.000,315.000
+15-10-2026,02633,Toko Sejati Mitra,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.500,50,50,100.000,100.000
+15-10-2026,02632,Salon Kreasi Tirta,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,150,300,1.800,250.000,270.000
+15-10-2026,02631,Toko Yasa Mega,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+15-10-2026,02633,Toko Sejati Mitra,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+16-10-2026,02635,Bimbel Zamrud Optima,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,500,50,150,75.000,75.000
+16-10-2026,02636,Percetakan Tunas Sukses,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,300,115,230,150.000,150.000
+16-10-2026,02634,Koperasi Sinar Global,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.400,70,140,150.000,476.000
+16-10-2026,02637,Hotel Cendana Nirwana,Katalog A5 64 hal,14.8x21 cm,64,Potong,Trim 3 sisi (3 potongan),3,potongan,2.000,40,120,75.000,240.000
+16-10-2026,02635,Bimbel Zamrud Optima,Brosur A3,29.7x42 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,500,315,315,100.000,157.500
+16-10-2026,02637,Hotel Cendana Nirwana,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+17-10-2026,02639,Resto Pratama Anggun,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,300,1.500,1.350,250.000,405.000
+17-10-2026,02640,Kampus Pratama,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+17-10-2026,02638,Sanken,Booklet A5 32 hal,14.8x21 cm,32,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+17-10-2026,02640,Kampus Pratama,Brosur A3,29.7x42 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,2.500,70,210,150.000,525.000
+17-10-2026,02638,Sanken,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+17-10-2026,02639,Resto Pratama Anggun,Buku A5 160 hal,14.8x21 cm,160,Jahit Benang,Jahit benang 10 katern,10,katern,300,250,2.500,250.000,750.000
+19-10-2026,02641,Toko Abadi,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,400,50,150,75.000,75.000
+19-10-2026,02643,Yayasan Cahaya Kartika,Booklet A4 24 hal,21x29.7 cm,24,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+19-10-2026,02641,Toko Abadi,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,400,1.500,1.350,250.000,540.000
+19-10-2026,02642,Toko Cendana Mulia,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+19-10-2026,02643,Yayasan Cahaya Kartika,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.500,90,180,150.000,270.000
+20-10-2026,02644,Percetakan Teknik Kencana,Brosur A4,21x29.7 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,750,55,110,100.000,100.000
+20-10-2026,02645,Sanken,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+20-10-2026,02644,Percetakan Teknik Kencana,Brosur A4,21x29.7 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,750,75,150,150.000,150.000
+20-10-2026,02645,Sanken,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.200,70,140,150.000,168.000
+22-10-2026,02646,Koperasi Sinar Global,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis,1,garis creasing,5.000,45,45,100.000,225.000
+23-10-2026,02650,Katering Pratama,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,250,250,1.250,250.000,312.500
+23-10-2026,02647,CV Tirta Makmur,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis,1,garis creasing,2.000,50,50,100.000,100.000
+23-10-2026,02649,Resto Berlian Tunas,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.400,70,140,150.000,476.000
+23-10-2026,02648,Salon Indah,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,500,115,345,150.000,172.500
+23-10-2026,02651,PT Surya Djaya,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,500,250,1.250,250.000,625.000
+23-10-2026,02649,Resto Berlian Tunas,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,3.400,50,100,100.000,340.000
+24-10-2026,02654,Koperasi Zamrud Berlian,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+24-10-2026,02653,PT Surya Djaya,Brosur 42x31.5,42x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+24-10-2026,02652,Yayasan Cahaya Persada,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,300,90,270,150.000,150.000
+24-10-2026,02653,PT Surya Djaya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.000,75,150,150.000,150.000
+24-10-2026,02652,Yayasan Cahaya Persada,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 3 garis sebelum lipat,3,garis creasing,300,65,195,100.000,100.000
+26-10-2026,02657,Sekolah Rejeki Bumi,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+26-10-2026,02659,Sanken,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,300,1.500,1.650,250.000,495.000
+26-10-2026,02655,CV Elok Pelita,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,1.000,220,1.760,250.000,1.760.000
+26-10-2026,02657,Sekolah Rejeki Bumi,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.200,70,140,150.000,168.000
+26-10-2026,02656,Percetakan Sentosa Tirta,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,300,90,180,150.000,150.000
+26-10-2026,02659,Sanken,Buku A5 192 hal,14.8x21 cm,192,Jahit Benang,Jahit benang 12 katern,12,katern,300,250,3.000,250.000,900.000
+26-10-2026,02656,Percetakan Sentosa Tirta,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.000,100,200,150.000,200.000
+27-10-2026,02663,Koperasi Abadi Indah,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,1.200,40,40,75.000,75.000
+27-10-2026,02661,Salon Mega,Booklet A5 24 hal,14.8x21 cm,24,Wrapping,Bungkus plastik per eksemplar,1,pcs,50,375,375,100.000,100.000
+27-10-2026,02664,Koperasi Global Bersama,Booklet A5 24 hal,14.8x21 cm,24,Potong,Trim 3 sisi (3 potongan),3,potongan,150,60,180,75.000,75.000
+27-10-2026,02662,Klinik Sukses Pratama,Buku A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,400,250,2.000,250.000,800.000
+27-10-2026,02660,Resto Sejahtera Harapan,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.500,70,140,150.000,210.000
+27-10-2026,02662,Klinik Sukses Pratama,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,400,1.500,1.050,250.000,420.000
+27-10-2026,02660,Resto Sejahtera Harapan,Brosur A5,14.8x21 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,1.500,50,100,100.000,150.000
+27-10-2026,02665,Sekolah Victoria,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.500,50,50,100.000,125.000
+27-10-2026,02664,Koperasi Global Bersama,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+27-10-2026,02661,Salon Mega,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+27-10-2026,02665,Sekolah Victoria,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.500,70,70,150.000,175.000
+28-10-2026,02668,Katering Pelita Citra,Booklet A5 32 hal,14.8x21 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,150,375,375,100.000,100.000
+28-10-2026,02666,Yayasan Sukses Idaman,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+28-10-2026,02670,UD Bersama Mitra,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,50,1.800,1.620,250.000,250.000
+28-10-2026,02669,Resto Berlian Tunas,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+28-10-2026,02671,CV Mulia Sentosa,Brosur A5,14.8x21 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,3.400,70,210,150.000,714.000
+28-10-2026,02667,Apotek Teknik Fajar,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,1.500,200,800,250.000,1.200.000
+28-10-2026,02668,Katering Pelita Citra,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,1.200,50,100,100.000,120.000
+28-10-2026,02671,CV Mulia Sentosa,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,1.200,40,40,75.000,75.000
+28-10-2026,02669,Resto Berlian Tunas,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,1.500,1.200,720,250.000,1.080.000
+29-10-2026,02674,Sekolah Mitra Makmur,Brosur A3,29.7x42 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.000,275,275,100.000,275.000
+29-10-2026,02675,Resto Berlian Tunas,Brosur A3,29.7x42 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,3.000,50,100,100.000,300.000
+29-10-2026,02674,Sekolah Mitra Makmur,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,1.000,75,150,150.000,150.000
+29-10-2026,02673,Percetakan Sentosa Tirta,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.500,70,70,150.000,150.000
+29-10-2026,02672,Sekolah Sejahtera Persada,Katalog A5 80 hal,14.8x21 cm,80,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.500,250,250,100.000,375.000
+29-10-2026,02675,Resto Berlian Tunas,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.000,70,140,150.000,420.000
+29-10-2026,02672,Sekolah Sejahtera Persada,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,1.500,200,1.000,250.000,1.500.000
+30-10-2026,02680,Sekolah Buana,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,10.000,200,200,100.000,2.000.000
+30-10-2026,02678,PT Surya Djaya,Brosur 42x31.5,42x31.5 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,10.000,30,30,75.000,300.000
+30-10-2026,02677,Hotel Utama Jaya,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,750,275,275,100.000,206.250
+30-10-2026,02679,Bengkel Zamrud Pratama,Buku A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,300,50,150,75.000,75.000
+30-10-2026,02680,Sekolah Buana,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,10.000,40,40,100.000,400.000
+30-10-2026,02678,PT Surya Djaya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+30-10-2026,02676,Hotel Sinar Persada,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,1.200,40,120,75.000,144.000
+30-10-2026,02679,Bengkel Zamrud Pratama,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+30-10-2026,02677,Hotel Utama Jaya,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,750,75,150,150.000,150.000
+30-10-2026,02676,Hotel Sinar Persada,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,1.200,70,70,150.000,150.000
+31-10-2026,02682,Koperasi Asri Bangsa,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+31-10-2026,02681,Toko Abadi,Katalog A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,500,50,150,75.000,75.000
+31-10-2026,02683,Sanken,Booklet A4 32 hal,21x29.7 cm,32,Jahit Benang,Jahit benang 2 katern,2,katern,200,300,600,250.000,250.000
+31-10-2026,02681,Toko Abadi,Brosur A4,21x29.7 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,500,90,270,150.000,150.000
+31-10-2026,02683,Sanken,Booklet A4 32 hal,21x29.7 cm,32,Potong,Trim 3 sisi (3 potongan),3,potongan,200,60,180,75.000,75.000
+31-10-2026,02682,Koperasi Asri Bangsa,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,300,50,50,75.000,75.000
+02-11-2026,02686,Klinik Zamrud Persada,Brosur A5,14.8x21 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,1.500,50,100,100.000,150.000
+02-11-2026,02685,Apotek Merdeka,Katalog A5 80 hal,14.8x21 cm,80,Lem,"Perfect binding, punggung 0.5 cm","0,5",cm tebal punggung,200,1.800,900,250.000,250.000
+02-11-2026,02687,Klinik Kreasi Pratama,Booklet A5 32 hal,14.8x21 cm,32,Jahit Benang,Jahit benang 2 katern,2,katern,200,300,600,250.000,250.000
+02-11-2026,02684,Toko Kencana Cendana,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,7.500,30,120,75.000,900.000
+02-11-2026,02686,Klinik Zamrud Persada,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+02-11-2026,02684,Toko Kencana Cendana,Brosur A4,21x29.7 cm,2,Bending,Creasing 1 garis,1,garis creasing,7.500,40,40,100.000,300.000
+02-11-2026,02687,Klinik Kreasi Pratama,Booklet A5 32 hal,14.8x21 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,200,375,375,100.000,100.000
+02-11-2026,02685,Apotek Merdeka,Katalog A5 80 hal,14.8x21 cm,80,Jahit Benang,Jahit benang 5 katern,5,katern,2.000,200,1.000,250.000,2.000.000
+03-11-2026,02688,Salon Samudra,Brosur A4,21x29.7 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,3.000,250,250,100.000,750.000
+03-11-2026,02688,Salon Samudra,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+04-11-2026,02690,Salon Cipta Sukses,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+04-11-2026,02692,CV Mandiri Mitra,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,50,300,1.200,250.000,250.000
+04-11-2026,02693,Bimbel Pelita,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,500,250,1.000,250.000,500.000
+04-11-2026,02691,Koperasi Abadi Indah,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+05-11-2026,02694,Percetakan Tunas Sukses,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,200,1.800,1.080,250.000,250.000
+05-11-2026,02695,Klinik Zamrud Lestari,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,500,1.500,900,250.000,450.000
+05-11-2026,02694,Percetakan Tunas Sukses,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.500,90,180,150.000,270.000
+05-11-2026,02695,Klinik Zamrud Lestari,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (4 potongan),4,potongan,5.000,35,140,75.000,700.000
+06-11-2026,02698,Bengkel Cahaya Cipta,Buku A5 160 hal,14.8x21 cm,160,Lem,"Perfect binding, punggung 0.9 cm","0,9",cm tebal punggung,200,1.800,1.620,250.000,324.000
+06-11-2026,02697,Katering Kreasi Handal,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,250,250,2.000,250.000,500.000
+06-11-2026,02698,Bengkel Cahaya Cipta,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,100,135,270,150.000,150.000
+06-11-2026,02697,Katering Kreasi Handal,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,3.400,50,50,100.000,170.000
+06-11-2026,02696,Yayasan Prima Makmur,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,50,135,270,150.000,150.000
+09-11-2026,02700,Bengkel Zamrud Pratama,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis,1,garis creasing,1.500,50,50,100.000,100.000
+09-11-2026,02702,PT Surya Djaya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,3.000,70,140,150.000,420.000
+09-11-2026,02701,Klinik Asri Buana,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+09-11-2026,02702,PT Surya Djaya,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,3.000,40,120,75.000,360.000
+10-11-2026,02704,Salon Samudra,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,1.500,1.200,1.320,250.000,1.980.000
+10-11-2026,02707,Yayasan Prima Makmur,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,400,250,2.000,250.000,800.000
+10-11-2026,02706,CV Damai Abadi,Katalog A5 80 hal,14.8x21 cm,80,Lem,"Perfect binding, punggung 0.5 cm","0,5",cm tebal punggung,50,1.800,900,250.000,250.000
+10-11-2026,02704,Salon Samudra,Buku A5 192 hal,14.8x21 cm,192,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+10-11-2026,02707,Yayasan Prima Makmur,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,250,1.500,1.050,250.000,262.500
+10-11-2026,02706,CV Damai Abadi,Katalog A5 80 hal,14.8x21 cm,80,Wrapping,Bungkus plastik per eksemplar,1,pcs,50,375,375,100.000,100.000
+10-11-2026,02705,Percetakan Sentosa Tirta,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,50,1.800,1.260,250.000,250.000
+11-11-2026,02709,CV Mulia Sentosa,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis,1,garis creasing,1.500,50,50,100.000,100.000
+11-11-2026,02708,Koperasi Sinar Global,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.500,70,140,150.000,350.000
+11-11-2026,02709,CV Mulia Sentosa,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+11-11-2026,02710,Koperasi Bumi Pelita,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,750,75,75,150.000,150.000
+11-11-2026,02710,Koperasi Bumi Pelita,Brosur 21x31.5,21x31.5 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,750,55,55,100.000,100.000
+12-11-2026,02711,Bengkel Zamrud Pratama,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+12-11-2026,02711,Bengkel Zamrud Pratama,Booklet A4 16 hal,21x29.7 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+13-11-2026,02712,Resto Sukses Bina,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.500,70,70,150.000,175.000
+13-11-2026,02712,Resto Sukses Bina,Brosur A3,29.7x42 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,2.500,50,50,100.000,125.000
+16-11-2026,02713,CV Mandiri Persada,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,1.500,90,180,150.000,270.000
+16-11-2026,02713,CV Mandiri Persada,Booklet A4 16 hal,21x29.7 cm,16,Potong,Trim 3 sisi (3 potongan),3,potongan,1.500,40,120,75.000,180.000
+17-11-2026,02717,Yayasan Bintang Sinar,Booklet A5 48 hal,14.8x21 cm,48,Wrapping,Bungkus plastik per eksemplar,1,pcs,400,315,315,100.000,126.000
+17-11-2026,02715,Resto Pratama Anggun,Buku A5 192 hal,14.8x21 cm,192,Potong,Trim 3 sisi (3 potongan),3,potongan,400,50,150,75.000,75.000
+17-11-2026,02717,Yayasan Bintang Sinar,Booklet A5 48 hal,14.8x21 cm,48,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,400,115,230,150.000,150.000
+17-11-2026,02715,Resto Pratama Anggun,Buku A5 192 hal,14.8x21 cm,192,Lem,"Perfect binding, punggung 1.1 cm","1,1",cm tebal punggung,400,1.500,1.650,250.000,660.000
+17-11-2026,02716,Apotek Merdeka Teknik,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+18-11-2026,02719,Toko Raya,Katalog A5 80 hal,14.8x21 cm,80,Potong,Trim 3 sisi (3 potongan),3,potongan,50,60,180,75.000,75.000
+18-11-2026,02721,Apotek Teknik Fajar,Booklet A5 16 hal,14.8x21 cm,16,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,250,115,230,150.000,150.000
+18-11-2026,02722,PT Handal Nirwana,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,5.000,65,130,150.000,650.000
+18-11-2026,02718,PT Surya Djaya,Brosur A3,29.7x42 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,3.000,250,250,100.000,750.000
+18-11-2026,02720,Sanken,Katalog A5 96 hal,14.8x21 cm,96,Jahit Benang,Jahit benang 6 katern,6,katern,300,250,1.500,250.000,450.000
+18-11-2026,02719,Toko Raya,Katalog A5 80 hal,14.8x21 cm,80,Lem,"Perfect binding, punggung 0.5 cm","0,5",cm tebal punggung,50,1.800,900,250.000,250.000
+18-11-2026,02720,Sanken,Katalog A5 96 hal,14.8x21 cm,96,Potong,Trim 3 sisi (3 potongan),3,potongan,300,50,150,75.000,75.000
+18-11-2026,02718,PT Surya Djaya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 4 (3 lipatan),3,lipatan,3.000,70,210,150.000,630.000
+19-11-2026,02723,Sekolah Unggul,Katalog A5 64 hal,14.8x21 cm,64,Lem,"Perfect binding, punggung 0.4 cm","0,4",cm tebal punggung,250,1.500,600,250.000,250.000
+19-11-2026,02724,PT Surya Djaya,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis,1,garis creasing,10.000,40,40,100.000,400.000
+19-11-2026,02725,PT Surya Djaya,Brosur A3,29.7x42 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,7.500,55,110,150.000,825.000
+20-11-2026,02728,UD Bersama Mitra,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,7.500,55,110,150.000,825.000
+20-11-2026,02727,Resto Bumi,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,1.000,1.320,924,250.000,924.000
+20-11-2026,02726,Resto Rejeki,Brosur A4,21x29.7 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,3.200,40,40,75.000,128.000
+20-11-2026,02727,Resto Bumi,Buku A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,1.000,220,1.760,250.000,1.760.000
+20-11-2026,02726,Resto Rejeki,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+21-11-2026,02729,Resto Lestari Elok,Katalog A5 128 hal,14.8x21 cm,128,Wrapping,Bungkus plastik per eksemplar,1,pcs,500,315,315,100.000,157.500
+21-11-2026,02730,PT Surya Djaya,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,5.000,65,65,150.000,325.000
+21-11-2026,02729,Resto Lestari Elok,Katalog A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,500,250,2.000,250.000,1.000.000
+21-11-2026,02730,PT Surya Djaya,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+23-11-2026,02733,Bimbel Garuda,Booklet A5 24 hal,14.8x21 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,150,135,270,150.000,150.000
+23-11-2026,02731,CV Mandiri Persada,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,2.000,70,70,150.000,150.000
+23-11-2026,02732,Toko Damai,Booklet A4 16 hal,21x29.7 cm,16,Jahit Kawat,Jilid kawat 3 titik,3,titik kawat,2.000,90,270,150.000,540.000
+23-11-2026,02731,CV Mandiri Persada,Katalog A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,750,1.320,792,250.000,594.000
+24-11-2026,02736,Klinik Garuda Unggul,Brosur A3,29.7x42 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+24-11-2026,02735,Apotek Cendana Damai,Buku A5 160 hal,14.8x21 cm,160,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+24-11-2026,02738,Yayasan Kreasi Kencana,Brosur A5,14.8x21 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,3.200,40,120,75.000,384.000
+24-11-2026,02736,Klinik Garuda Unggul,Brosur A3,29.7x42 cm,2,Potong,Potong ukuran jadi (1 potongan),1,potongan,4.000,35,35,75.000,140.000
+24-11-2026,02738,Yayasan Kreasi Kencana,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
+24-11-2026,02735,Apotek Cendana Damai,Brosur A5,14.8x21 cm,2,Bending,Creasing 1 garis sebelum lipat,1,garis creasing,1.000,55,55,100.000,100.000
+24-11-2026,02737,Sanken,Brosur A4,21x29.7 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,1.200,250,250,100.000,300.000
+24-11-2026,02734,Klinik Satria Santoso,Buku A5 128 hal,14.8x21 cm,128,Lem,"Perfect binding, punggung 0.7 cm","0,7",cm tebal punggung,1.000,1.320,924,250.000,924.000
+24-11-2026,02737,Sanken,Brosur A5,14.8x21 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,4.000,65,130,150.000,520.000
+24-11-2026,02734,Klinik Satria Santoso,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (2 potongan),2,potongan,3.400,40,80,75.000,272.000
+25-11-2026,02739,Sekolah Sejahtera Persada,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,300,90,90,150.000,150.000
+25-11-2026,02741,Sanken,Buku A5 128 hal,14.8x21 cm,128,Potong,Trim 3 sisi (3 potongan),3,potongan,1.000,45,135,75.000,135.000
+25-11-2026,02741,Sanken,Buku A5 128 hal,14.8x21 cm,128,Jahit Benang,Jahit benang 8 katern,8,katern,1.000,220,1.760,250.000,1.760.000
+26-11-2026,02745,Percetakan Karya,Brosur 42x31.5,42x31.5 cm,2,Bending,Creasing 2 garis sebelum lipat,2,garis creasing,7.500,40,80,100.000,600.000
+26-11-2026,02742,Yayasan Raya Surya,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+26-11-2026,02744,CV Berlian Kreasi,Brosur 21x31.5,21x31.5 cm,2,Potong,Potong ukuran jadi (3 potongan),3,potongan,3.000,40,120,75.000,360.000
+26-11-2026,02742,Yayasan Raya Surya,Brosur 21x31.5,21x31.5 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,4.000,225,225,100.000,900.000
+26-11-2026,02744,CV Berlian Kreasi,Brosur 21x31.5,21x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.000,70,70,150.000,210.000
+26-11-2026,02743,PT Surya Djaya,Katalog A5 64 hal,14.8x21 cm,64,Potong,Trim 3 sisi (3 potongan),3,potongan,400,50,150,75.000,75.000
+26-11-2026,02745,Percetakan Karya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,7.500,55,110,150.000,825.000
+26-11-2026,02743,PT Surya Djaya,Katalog A5 64 hal,14.8x21 cm,64,Jahit Benang,Jahit benang 4 katern,4,katern,400,250,1.000,250.000,400.000
+27-11-2026,02747,Yayasan Sukses Raya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,4.000,65,65,150.000,260.000
+27-11-2026,02746,Sekolah Sentosa Bangsa,Buku A5 96 hal,14.8x21 cm,96,Lem,"Perfect binding, punggung 0.6 cm","0,6",cm tebal punggung,150,1.800,1.080,250.000,250.000
+27-11-2026,02748,Bengkel Zamrud Pratama,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,500,90,90,150.000,150.000
+27-11-2026,02746,Sekolah Sentosa Bangsa,Brosur A4,21x29.7 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.400,70,70,150.000,238.000
+28-11-2026,02750,Yayasan Sukses Raya,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,500,115,230,150.000,150.000
+28-11-2026,02749,Toko Sejati Mitra,Booklet A5 32 hal,14.8x21 cm,32,Wrapping,Bungkus plastik per eksemplar,1,pcs,200,375,375,100.000,100.000
+28-11-2026,02750,Yayasan Sukses Raya,Brosur 42x31.5,42x31.5 cm,2,Lipat,Lipat 3 (2 lipatan),2,lipatan,2.000,70,140,150.000,280.000
+28-11-2026,02749,Toko Sejati Mitra,Booklet A5 32 hal,14.8x21 cm,32,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,200,135,270,150.000,150.000
+30-11-2026,02752,Yayasan Mandala Kreasi,Booklet A4 24 hal,21x29.7 cm,24,Jahit Kawat,Jilid kawat 2 titik,2,titik kawat,2.000,90,180,150.000,360.000
+30-11-2026,02751,Hotel Mandiri Cahaya,Brosur A5,14.8x21 cm,2,Wrapping,Bungkus plastik per eksemplar,1,pcs,3.200,250,250,100.000,800.000
+30-11-2026,02751,Hotel Mandiri Cahaya,Brosur A5,14.8x21 cm,2,Lipat,Lipat 2 (1 lipatan),1,lipatan,3.200,70,70,150.000,224.000
