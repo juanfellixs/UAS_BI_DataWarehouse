@@ -1,4 +1,3 @@
-
 import sys
 import re
 from pathlib import Path
@@ -14,6 +13,7 @@ from decimal import Decimal
 from db_connection import engine
 from hitung_tarif import hitung_tarif
 from ui_shared import render_header, render_navigasi, terapkan_tema
+from etl_pipeline import jalankan_etl
 
 # Konfigurasi halaman
 st.set_page_config(
@@ -338,6 +338,23 @@ try:
 
     if pesan_simpan:
         st.success(pesan_simpan)
+
+    pesan_etl = st.session_state.pop(
+        "pesan_etl",
+        None
+    )
+
+    pesan_etl_error = st.session_state.pop(
+        "pesan_etl_error",
+        None
+    )
+
+    if pesan_etl:
+        st.success(pesan_etl)
+
+    if pesan_etl_error:
+        st.warning(pesan_etl_error)
+
 
     # Informasi transaksi
     with st.container(border=True):
@@ -817,19 +834,42 @@ try:
             disabled=bool(masalah_simpan)
         ):
             try:
+                # 1. Simpan transaksi ke database operasional
                 transaksi_id = simpan_transaksi(
                     transaksi_aktif,
                     daftar_detail
                 )
-                
+
+                # 2. Simpan pesan keberhasilan transaksi
+                st.session_state.pesan_sukses_simpan = (
+                    f"Transaksi berhasil disimpan. ID transaksi: {transaksi_id}"
+                )
+
+                # 3. Jalankan ETL setelah transaksi berhasil disimpan
+                try:
+                    with st.spinner(
+                        "Transaksi tersimpan. Sedang memperbarui Data Warehouse..."
+                    ):
+                        hasil_etl = jalankan_etl()
+
+                    st.session_state.pesan_etl = (
+                        "ETL berhasil. Data Warehouse telah diperbarui. "
+                        f"Jumlah baris: {hasil_etl['jumlah_baris']:,}."
+                    )
+
+                except Exception as e:
+                    st.session_state.pesan_etl_error = (
+                        "Transaksi berhasil disimpan, tetapi ETL gagal. "
+                        "Data Warehouse belum dipastikan diperbarui. "
+                        f"Detail error: {e}"
+                    )
+
+                # 4. Bersihkan form setelah transaksi tersimpan
                 st.session_state.detail_transaksi = []
                 st.session_state.transaksi_aktif = None
                 st.session_state.minta_ubah_identitas = False
 
-                st.session_state.pesan_sukses_simpan = (
-                    f"Transaksi berhasil disimpan. ID transaksi: {transaksi_id}"
-                )
-            
+                # 5. Bersihkan cache dan muat ulang halaman
                 st.cache_data.clear()
                 st.rerun()
 
@@ -846,8 +886,8 @@ try:
             except Exception as e:
                 st.error(
                     f"Penyimpanan transaksi gagal. "
-                    f"Proses database dibatalkan. Detail: {e}"
+                    f"Detail: {e}"
                 )
-        
+
 except Exception as e:
     st.error(f"Terjadi kesalahan: {e}")

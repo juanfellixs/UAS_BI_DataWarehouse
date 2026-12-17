@@ -518,9 +518,34 @@ def load_data(transformed_data):
     print("\nLOAD BERHASIL!")
     print("Data staging, dimensi, dan fakta berhasil diperbarui.")
 
-if __name__ == "__main__":
+
+def jalankan_etl():
+    """
+    Menjalankan pipeline ETL dari aplikasi Streamlit
+    maupun eksekusi langsung Python.
+    """
+
     test_connections()
+
     extracted_data = extract_data()
     inspect_extracted_data(extracted_data)
+
     transformed_data = transform_data(extracted_data)
+
     load_data(transformed_data)
+
+    return {
+        "status": "berhasil",
+        "jumlah_baris": len(transformed_data),
+        "total_nilai": float(
+            transformed_data["jumlah_rp"].sum()
+        )
+    }
+
+
+if __name__ == "__main__":
+    hasil = jalankan_etl()
+
+    print("\nETL SELESAI!")
+    print("Jumlah baris:", hasil["jumlah_baris"])
+    print("Total nilai:", hasil["total_nilai"])
